@@ -17,9 +17,14 @@ import {
 import { apiFetch } from "./api";
 import "./SettingsPage.css";
 
-function SettingsPage({ appearance, setAppearance }) {
+function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
   const [activeTab, setActiveTab] = useState("profile");
 
+  // PASSWORD STATUS
+  const [hasPassword, setHasPassword] = useState(null);
+  const [passwordStatusLoading, setPasswordStatusLoading] = useState(true);
+
+  // PROFILE
   const [profile, setProfile] = useState({
     name: "SocialFlow User",
     username: "",
@@ -27,6 +32,7 @@ function SettingsPage({ appearance, setAppearance }) {
     bio: "",
   });
 
+  // NOTIFICATIONS
   const [notifications, setNotifications] = useState({
     scheduled: true,
     published: true,
@@ -34,9 +40,56 @@ function SettingsPage({ appearance, setAppearance }) {
     reminders: true,
   });
 
+  // GENERAL STATE
   const [notice, setNotice] = useState("");
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
+
+  // PASSWORD CHANGE STATE
+  const [passwordData, setPasswordData] = useState({
+    current_password: "",
+    new_password: "",
+    confirm_password: "",
+  });
+
+  const [showPasswords, setShowPasswords] = useState(false);
+  const [changingPassword, setChangingPassword] = useState(false);
+
+  // LOAD PASSWORD STATUS
+  useEffect(() => {
+    let active = true;
+
+    const loadPasswordStatus = async () => {
+      try {
+        const response = await apiFetch("accounts/profile/");
+
+        if (!response.ok) {
+          throw new Error("Could not check password status.");
+        }
+
+        const data = await response.json();
+
+        if (active) {
+          setHasPassword(data.has_password);
+        }
+      } catch (error) {
+        if (active) {
+          console.error("Password status error:", error);
+          setNotice(error.message);
+        }
+      } finally {
+        if (active) {
+          setPasswordStatusLoading(false);
+        }
+      }
+    };
+
+    loadPasswordStatus();
+
+    return () => {
+      active = false;
+    };
+  }, []);
 
   // LOAD SETTINGS FROM DJANGO
   useEffect(() => {
@@ -92,6 +145,7 @@ function SettingsPage({ appearance, setAppearance }) {
     };
   }, [setAppearance]);
 
+  // SETTINGS TABS
   const tabs = [
     { id: "profile", label: "Profile", icon: User },
     { id: "appearance", label: "Appearance", icon: Palette },
@@ -99,6 +153,7 @@ function SettingsPage({ appearance, setAppearance }) {
     { id: "account", label: "Account", icon: Shield },
   ];
 
+  // UPDATE PROFILE
   const updateProfile = (field, value) => {
     setProfile((previous) => ({
       ...previous,
@@ -106,6 +161,7 @@ function SettingsPage({ appearance, setAppearance }) {
     }));
   };
 
+  // TOGGLE NOTIFICATIONS
   const toggleNotification = (field) => {
     setNotifications((previous) => ({
       ...previous,
@@ -125,6 +181,7 @@ function SettingsPage({ appearance, setAppearance }) {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
+          username: profile.username,
           display_name: profile.name,
           bio: profile.bio,
           notifications,
@@ -136,8 +193,17 @@ function SettingsPage({ appearance, setAppearance }) {
 
       if (!response.ok) {
         throw new Error(
-          data.detail || "Could not save your settings."
+          data.detail ||
+          Object.values(data).flat().join(" ") ||
+          "Could not save your settings."
         );
+      }
+
+      if (onUserUpdated) {
+        onUserUpdated({
+          username: data.username,
+          display_name: data.display_name,
+        });
       }
 
       setNotice("Settings saved successfully!");
@@ -148,6 +214,55 @@ function SettingsPage({ appearance, setAppearance }) {
     }
   };
 
+  // SET OR CHANGE PASSWORD
+  const handleChangePassword = async (e) => {
+    e.preventDefault();
+
+    try {
+      setChangingPassword(true);
+      setNotice("");
+
+      const response = await apiFetch("accounts/change-password/", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(passwordData),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        const errorMessage = Object.values(data)
+          .flat()
+          .join(" ");
+
+        throw new Error(
+          errorMessage || "Could not save your password."
+        );
+      }
+
+      setPasswordData({
+        current_password: "",
+        new_password: "",
+        confirm_password: "",
+      });
+
+      setHasPassword(true);
+
+      setNotice(
+        hasPassword
+          ? "Password changed successfully!"
+          : "Password set successfully!"
+      );
+    } catch (error) {
+      setNotice(error.message);
+    } finally {
+      setChangingPassword(false);
+    }
+  };
+
+  // LOADING SCREEN
   if (loading) {
     return (
       <section className="settings-page">
@@ -175,6 +290,8 @@ function SettingsPage({ appearance, setAppearance }) {
       )}
 
       <div className="settings-layout">
+
+        {/* SIDEBAR */}
         <aside className="settings-sidebar">
           {tabs.map((tab) => {
             const Icon = tab.icon;
@@ -229,8 +346,11 @@ function SettingsPage({ appearance, setAppearance }) {
                   Username
                   <input
                     value={profile.username}
-                    readOnly
-                    title="Username changes will be added separately."
+                    onChange={(e) =>
+                      updateProfile("username", e.target.value)
+                    }
+                    placeholder="Choose a username"
+                    required
                   />
                 </label>
 
@@ -422,12 +542,112 @@ function SettingsPage({ appearance, setAppearance }) {
 
                 <div>
                   <strong>Password & Security</strong>
-                  <p>Password management will be connected separately.</p>
+                  <p>
+                    {hasPassword
+                      ? "Update your SocialFlow password."
+                      : "Create a password for username and password login."}
+                  </p>
                 </div>
               </div>
 
+              {passwordStatusLoading ? (
+                <p>Checking your password settings...</p>
+              ) : hasPassword === null ? (
+                <p>
+                  Could not verify your password status. Please reload
+                  the page and try again.
+                </p>
+              ) : (
+                <form
+                  className="settings-form password-form"
+                  onSubmit={handleChangePassword}
+                >
+                  {/* CURRENT PASSWORD: ONLY FOR EXISTING PASSWORD USERS */}
+                  {hasPassword && (
+                    <label>
+                      Current Password
+
+                      <input
+                        type={showPasswords ? "text" : "password"}
+                        value={passwordData.current_password}
+                        onChange={(e) =>
+                          setPasswordData({
+                            ...passwordData,
+                            current_password: e.target.value,
+                          })
+                        }
+                        placeholder="Enter current password"
+                        required
+                      />
+                    </label>
+                  )}
+
+                  <label>
+                    New Password
+
+                    <input
+                      type={showPasswords ? "text" : "password"}
+                      value={passwordData.new_password}
+                      onChange={(e) =>
+                        setPasswordData({
+                          ...passwordData,
+                          new_password: e.target.value,
+                        })
+                      }
+                      placeholder="Enter new password"
+                      minLength={8}
+                      required
+                    />
+                  </label>
+
+                  <label>
+                    Confirm New Password
+
+                    <input
+                      type={showPasswords ? "text" : "password"}
+                      value={passwordData.confirm_password}
+                      onChange={(e) =>
+                        setPasswordData({
+                          ...passwordData,
+                          confirm_password: e.target.value,
+                        })
+                      }
+                      placeholder="Confirm new password"
+                      minLength={8}
+                      required
+                    />
+                  </label>
+
+                  <label className="password-visibility">
+                    <input
+                      type="checkbox"
+                      checked={showPasswords}
+                      onChange={(e) =>
+                        setShowPasswords(e.target.checked)
+                      }
+                    />
+                    Show passwords
+                  </label>
+
+                  <button
+                    type="submit"
+                    className="primary-button settings-save-button"
+                    disabled={changingPassword}
+                  >
+                    <Lock size={16} />
+
+                    {changingPassword
+                      ? "Saving..."
+                      : hasPassword
+                        ? "Change Password"
+                        : "Set Password"}
+                  </button>
+                </form>
+              )}
+
               <div className="settings-account-warning">
                 <Shield size={20} />
+
                 <div>
                   <strong>Account Security</strong>
                   <p>

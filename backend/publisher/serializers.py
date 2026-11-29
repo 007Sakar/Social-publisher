@@ -1,4 +1,6 @@
 
+
+from django.contrib.auth import get_user_model
 from rest_framework import serializers
 from .models import Media, ScheduledPost, UserSettings
 import os
@@ -189,11 +191,14 @@ class ScheduledPostSerializer(serializers.ModelSerializer):
 # USER SETTINGS SERIALIZER
 # ==========================================
 
+User = get_user_model()
+
+
 class UserSettingsSerializer(serializers.ModelSerializer):
 
     username = serializers.CharField(
         source='owner.username',
-        read_only=True
+        required=False
     )
 
     email = serializers.EmailField(
@@ -214,6 +219,28 @@ class UserSettingsSerializer(serializers.ModelSerializer):
         ]
 
         read_only_fields = [
-            'username',
             'email'
         ]
+
+    def validate_username(self, value):
+        request = self.context.get('request')
+
+        if User.objects.filter(
+            username__iexact=value
+        ).exclude(
+            pk=request.user.pk
+        ).exists():
+            raise serializers.ValidationError(
+                "This username is already taken."
+            )
+
+        return value
+
+    def update(self, instance, validated_data):
+        owner_data = validated_data.pop('owner', {})
+
+        if 'username' in owner_data:
+            instance.owner.username = owner_data['username']
+            instance.owner.save(update_fields=['username'])
+
+        return super().update(instance, validated_data)

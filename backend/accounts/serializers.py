@@ -1,7 +1,12 @@
 
+from django.contrib.auth.password_validation import validate_password
 from django.contrib.auth.models import User
 from rest_framework import serializers
 
+
+# ==========================================
+# REGISTRATION SERIALIZER
+# ==========================================
 
 class RegisterSerializer(serializers.ModelSerializer):
 
@@ -50,9 +55,16 @@ class RegisterSerializer(serializers.ModelSerializer):
         )
 
         return user
+
+
+# ==========================================
+# LOGIN SERIALIZER
+# ==========================================
+
 class LoginSerializer(serializers.Serializer):
 
     username = serializers.CharField()
+
     password = serializers.CharField(
         write_only=True
     )
@@ -71,4 +83,60 @@ class LoginSerializer(serializers.Serializer):
             )
 
         attrs['user'] = user
+
         return attrs
+
+class ChangePasswordSerializer(serializers.Serializer):
+
+    current_password = serializers.CharField(
+        write_only=True,
+        required=False,
+        allow_blank=True
+    )
+
+    new_password = serializers.CharField(
+        write_only=True
+    )
+
+    confirm_password = serializers.CharField(
+        write_only=True
+    )
+
+    def validate(self, data):
+        user = self.context['request'].user
+
+        if user.has_usable_password():
+            if not data.get('current_password'):
+                raise serializers.ValidationError({
+                    'current_password': 'Current password is required.'
+                })
+
+            if not user.check_password(data['current_password']):
+                raise serializers.ValidationError({
+                    'current_password': 'Your current password is incorrect.'
+                })
+
+            if data['current_password'] == data['new_password']:
+                raise serializers.ValidationError({
+                    'new_password': 'Your new password must be different.'
+                })
+
+        if data['new_password'] != data['confirm_password']:
+            raise serializers.ValidationError({
+                'confirm_password': 'The new passwords do not match.'
+            })
+
+        validate_password(data['new_password'], user)
+
+        return data
+
+    def save(self):
+        user = self.context['request'].user
+
+        user.set_password(
+            self.validated_data['new_password']
+        )
+
+        user.save()
+
+        return user

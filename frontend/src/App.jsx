@@ -13,6 +13,7 @@ import DraftsPage from "./DraftsPage";
 import AnalyticsPage from "./AnalyticsPage";
 import SettingsPage from "./SettingsPage";
 import AuthPage from "./AuthPage";
+import ResetPasswordPage from "./ResetPasswordPage";
 import { apiFetch } from "./api";
 
 
@@ -551,7 +552,25 @@ const handleSubmit = async () => {
 
   const isVideo = file?.type.startsWith("video/");
 
-  if (authChecking) {
+  
+  // DETECT PASSWORD RESET URL
+const isResetPasswordPage =
+  window.location.pathname.replace(/\/+$/, "") === "/reset-password";
+
+if (isResetPasswordPage) {
+  return (
+    <ResetPasswordPage
+      theme={theme}
+      onBackToLogin={() => {
+        window.history.replaceState({}, "", "/");
+        window.location.reload();
+      }}
+    />
+  );
+}
+
+// VERIFYING LOGIN
+if (authChecking) {
   return (
     <div className="auth-page">
       <p>Verifying your account...</p>
@@ -559,6 +578,7 @@ const handleSubmit = async () => {
   );
 }
 
+// SHOW LOGIN PAGE
 if (!authToken) {
   return (
     <AuthPage
@@ -567,7 +587,6 @@ if (!authToken) {
     />
   );
 }
-
   return (
     <div
   className="app-shell"
@@ -650,11 +669,15 @@ if (!authToken) {
 
     <div className="profile">
   <div className="profile-avatar">
-    {(currentUser?.username || "U").charAt(0).toUpperCase()}
+   {(currentUser?.display_name || currentUser?.username || "U")
+  .charAt(0)
+  .toUpperCase()}
   </div>
 
   <div className="profile-info">
-    <strong>{currentUser?.username || "User"}</strong>
+    <strong>
+  {currentUser?.display_name || currentUser?.username || "User"}
+</strong>
     <span>{currentUser?.email || "Account"}</span>
   </div>
 
@@ -712,7 +735,9 @@ if (!authToken) {
 
               <h1>
   {activePage === "Overview"
-    ? `Good to see you, ${currentUser?.username || "there"}!`
+   ? `Good to see you, ${
+    currentUser?.display_name || currentUser?.username || "there"
+  }!`
     : activePage}
 </h1>
 
@@ -813,9 +838,15 @@ if (!authToken) {
 ) : activePage === "Analytics" ? (
   <AnalyticsPage />
 ) : activePage === "Settings" ? (
-  <SettingsPage
+ <SettingsPage
   appearance={theme}
   setAppearance={setTheme}
+  onUserUpdated={(updatedUser) => {
+    setCurrentUser((previous) => ({
+      ...previous,
+      ...updatedUser,
+    }));
+  }}
 />
 ) : activePage === "Media Library" ? (
             <section style={{ marginTop: "30px" }}>
