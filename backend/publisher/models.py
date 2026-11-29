@@ -109,3 +109,34 @@ class UserSettings(models.Model):
 
     def __str__(self):
         return f"Settings for {self.owner.username}"
+
+
+
+class YouTubeAccount(models.Model):
+    owner = models.ForeignKey(
+        'auth.User',
+        on_delete=models.CASCADE,
+        related_name='youtube_accounts'
+    )
+
+    channel_id = models.CharField(max_length=255)
+    channel_title = models.CharField(max_length=255)
+
+    # These fields will contain encrypted tokens, never plain-text tokens.
+    encrypted_access_token = models.TextField()
+    encrypted_refresh_token = models.TextField(blank=True)
+
+    token_expiry = models.DateTimeField(null=True, blank=True)
+    connected_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['owner', 'channel_id'],
+                name='unique_youtube_channel_per_user'
+            )
+        ]
+
+    def __str__(self):
+        return f"{self.channel_title} ({self.owner.username})"

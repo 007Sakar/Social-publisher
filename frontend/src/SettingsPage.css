@@ -430,3 +430,142 @@
 .password-form .settings-save-button {
   margin-top: 5px;
 }
+
+
+
+/* YOUTUBE CONNECTION SECTION */
+
+.youtube-connection-section {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #292c3b;
+}
+
+.youtube-icon {
+  color: #ff4545;
+  background: #382329;
+}
+
+.youtube-account-info {
+  flex: 1;
+}
+
+.youtube-empty-message {
+  padding: 15px;
+  color: #9294a5;
+  font-size: 13px;
+  background: #202331;
+  border-radius: 8px;
+}
+
+.youtube-account-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.youtube-connected-account {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px;
+  background: #202331;
+  border: 1px solid #343747;
+  border-radius: 9px;
+}
+
+.youtube-connected-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.youtube-connected-details strong {
+  color: white;
+  font-size: 13px;
+}
+
+.youtube-connected-details span {
+  color: #9294a5;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.youtube-connected-details .youtube-connected-status {
+  color: #7ee0ae;
+}
+
+.youtube-connect-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 11px 18px;
+}
+
+.youtube-disconnect-button {
+  padding: 9px 13px;
+  background: #382329;
+  border: 1px solid #633b43;
+  border-radius: 7px;
+  color: #ff8585;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.youtube-disconnect-button:hover {
+  background: #4b2931;
+}
+
+.youtube-disconnect-button:disabled,
+.youtube-connect-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* LIGHT THEME */
+
+.app-shell[data-theme="light"] .youtube-connection-section {
+  border-top-color: #e1e3eb;
+}
+
+.app-shell[data-theme="light"] .youtube-empty-message,
+.app-shell[data-theme="light"] .youtube-connected-account {
+  background: #f5f6fa;
+  border-color: #e1e3eb;
+  color: #252638;
+}
+
+.app-shell[data-theme="light"] .youtube-connected-details strong {
+  color: #252638;
+}
+
+.app-shell[data-theme="light"] .youtube-connected-details span {
+  color: #77798a;
+}
+
+.app-shell[data-theme="light"] .youtube-connected-details .youtube-connected-status {
+  color: #16834e;
+}
+
+.app-shell[data-theme="light"] .youtube-disconnect-button {
+  background: #fff0f0;
+  border-color: #f2cccc;
+  color: #c33b3b;
+}
+
+.app-shell[data-theme="light"] .youtube-disconnect-button:hover {
+  background: #ffe2e2;
+}
+
+@media (max-width: 550px) {
+  .youtube-connected-account {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

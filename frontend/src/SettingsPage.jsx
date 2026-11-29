@@ -12,6 +12,7 @@ import {
   Mail,
   Lock,
   CheckCircle2,
+  Youtube,
 } from "lucide-react";
 
 import { apiFetch } from "./api";
@@ -54,6 +55,14 @@ function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
 
   const [showPasswords, setShowPasswords] = useState(false);
   const [changingPassword, setChangingPassword] = useState(false);
+
+// YOUTUBE ACCOUNT STATE
+const [youtubeAccounts, setYoutubeAccounts] = useState([]);
+const [youtubeLoading, setYoutubeLoading] = useState(true);
+const [youtubeConnecting, setYoutubeConnecting] = useState(false);
+const [youtubeDisconnecting, setYoutubeDisconnecting] = useState(null);
+
+
 
   // LOAD PASSWORD STATUS
   useEffect(() => {
@@ -144,6 +153,44 @@ function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
       active = false;
     };
   }, [setAppearance]);
+
+// LOAD CONNECTED YOUTUBE ACCOUNTS
+useEffect(() => {
+  let active = true;
+
+  const loadYouTubeAccounts = async () => {
+    try {
+      const response = await apiFetch("youtube/status/");
+
+      if (!response.ok) {
+        throw new Error("Could not load connected YouTube accounts.");
+      }
+
+      const data = await response.json();
+
+      if (active) {
+        setYoutubeAccounts(data);
+      }
+    } catch (error) {
+      if (active) {
+        console.error("YouTube account error:", error);
+      }
+    } finally {
+      if (active) {
+        setYoutubeLoading(false);
+      }
+    }
+  };
+
+  loadYouTubeAccounts();
+
+  return () => {
+    active = false;
+  };
+}, []);
+
+
+
 
   // SETTINGS TABS
   const tabs = [
@@ -261,6 +308,83 @@ function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
       setChangingPassword(false);
     }
   };
+
+
+
+
+  // CONNECT YOUTUBE ACCOUNT
+  const handleConnectYouTube = async () => {
+    try {
+      setYoutubeConnecting(true);
+      setNotice("");
+
+      const response = await apiFetch("youtube/connect/", {
+        method: "POST",
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(
+          data.detail || "Could not start YouTube connection."
+        );
+      }
+
+      if (!data.authorization_url) {
+        throw new Error("Google authorization URL was not returned.");
+      }
+
+      window.location.href = data.authorization_url;
+    } catch (error) {
+      setNotice(error.message);
+      setYoutubeConnecting(false);
+    }
+  };
+
+  // DISCONNECT YOUTUBE ACCOUNT
+  const handleDisconnectYouTube = async (accountId) => {
+    const confirmed = window.confirm(
+      "Are you sure you want to disconnect this YouTube account?"
+    );
+
+    if (!confirmed) return;
+
+    try {
+      setYoutubeDisconnecting(accountId);
+      setNotice("");
+
+      const response = await apiFetch("youtube/disconnect/", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          account_id: accountId,
+        }),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(
+          data.detail || data.error || "Could not disconnect YouTube account."
+        );
+      }
+
+      setYoutubeAccounts((previous) =>
+        previous.filter((account) => account.id !== accountId)
+      );
+
+      setNotice("YouTube account disconnected successfully!");
+    } catch (error) {
+      setNotice(error.message);
+    } finally {
+      setYoutubeDisconnecting(null);
+    }
+  };
+
+
+
 
   // LOADING SCREEN
   if (loading) {
@@ -644,6 +768,72 @@ function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
                   </button>
                 </form>
               )}
+
+
+{/* YOUTUBE ACCOUNT CONNECTION */}
+<div className="youtube-connection-section">
+  <div className="settings-panel-heading">
+    <h3>Social Media Connections</h3>
+    <p>Connect your YouTube channel to publish videos through SocialFlow.</p>
+  </div>
+
+  <div className="settings-account-item">
+    <div className="settings-account-icon youtube-icon">
+      <Youtube size={20} />
+    </div>
+
+    <div className="youtube-account-info">
+      <strong>YouTube</strong>
+      <p>Connect and manage your YouTube channel.</p>
+    </div>
+  </div>
+
+  {youtubeLoading ? (
+    <p className="youtube-empty-message">
+      Loading YouTube connections...
+    </p>
+  ) : youtubeAccounts.length === 0 ? (
+    <p className="youtube-empty-message">
+      No YouTube accounts connected yet.
+    </p>
+  ) : (
+    <div className="youtube-account-list">
+      {youtubeAccounts.map((account) => (
+        <div className="youtube-connected-account" key={account.id}>
+          <div className="youtube-connected-details">
+            <strong>{account.channel_title}</strong>
+            <span>Channel ID: {account.channel_id}</span>
+            <span className="youtube-connected-status">Connected</span>
+          </div>
+
+          <button
+            type="button"
+            className="youtube-disconnect-button"
+            onClick={() => handleDisconnectYouTube(account.id)}
+            disabled={youtubeDisconnecting === account.id}
+          >
+            {youtubeDisconnecting === account.id
+              ? "Disconnecting..."
+              : "Disconnect"}
+          </button>
+        </div>
+      ))}
+    </div>
+  )}
+
+  <button
+    type="button"
+    className="primary-button youtube-connect-button"
+    onClick={handleConnectYouTube}
+    disabled={youtubeConnecting}
+  >
+    <Youtube size={17} />
+    {youtubeConnecting ? "Connecting..." : "Connect YouTube Account"}
+  </button>
+</div>
+
+
+
 
               <div className="settings-account-warning">
                 <Shield size={20} />

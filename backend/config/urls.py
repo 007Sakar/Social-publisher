@@ -7,6 +7,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include('publisher.urls')),
     path('api/accounts/', include('accounts.urls')),
+    path('api/youtube/', include('publisher.youtube_urls')),
 ]
 
 if settings.DEBUG:

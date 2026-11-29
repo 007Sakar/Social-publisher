@@ -81,6 +81,16 @@ const [authChecking, setAuthChecking] = useState(() =>
 
   const [selectedPlatforms, setSelectedPlatforms] = useState([]);
 
+
+  // YOUTUBE PUBLISHING STATE
+  const [youtubeAccounts, setYoutubeAccounts] = useState([]);
+  const [selectedYoutubeAccountId, setSelectedYoutubeAccountId] = useState("");
+  const [youtubeTitle, setYoutubeTitle] = useState("");
+  const [youtubeDescription, setYoutubeDescription] = useState("");
+  const [youtubePrivacy, setYoutubePrivacy] = useState("private");
+  const [youtubeUploading, setYoutubeUploading] = useState(false);
+
+
   const [file, setFile] = useState(null);
   const [mediaItems, setMediaItems] = useState([]);
   const [uploadedMedia, setUploadedMedia] = useState(null);
@@ -247,6 +257,45 @@ useEffect(() => {
   }, [authToken]);
 
 
+// LOAD CONNECTED YOUTUBE ACCOUNTS
+useEffect(() => {
+  if (!authToken) {
+    setYoutubeAccounts([]);
+    setSelectedYoutubeAccountId("");
+    return;
+  }
+
+  const loadYoutubeAccounts = async () => {
+    try {
+      const response = await apiFetch("youtube/status/");
+
+      if (!response.ok) {
+        throw new Error("Could not load YouTube accounts.");
+      }
+
+      const data = await response.json();
+
+      setYoutubeAccounts(data);
+
+      if (data.length > 0) {
+        setSelectedYoutubeAccountId((previous) =>
+          previous || String(data[0].id)
+        );
+      } else {
+        setSelectedYoutubeAccountId("");
+      }
+
+    } catch (error) {
+      console.error("YouTube accounts loading error:", error);
+    }
+  };
+
+  loadYoutubeAccounts();
+}, [authToken]);
+
+
+
+
   // LOAD POST STATISTICS FROM DJANGO BACKEND
 useEffect(() => {
   if (!authToken) return;
@@ -393,6 +442,69 @@ useEffect(() => {
     handleFile(event.dataTransfer.files[0]);
   };
 
+
+// PUBLISH VIDEO TO YOUTUBE
+const handleYouTubePublish = async () => {
+  if (!uploadedMedia || uploadedMedia.media_type !== "video") {
+    setNotice("Please upload a video before publishing to YouTube.");
+    return;
+  }
+
+  if (!selectedYoutubeAccountId) {
+    setNotice("Please select a connected YouTube channel.");
+    return;
+  }
+
+  if (!youtubeTitle.trim()) {
+    setNotice("Please enter a YouTube video title.");
+    return;
+  }
+
+  try {
+    setYoutubeUploading(true);
+    setNotice("Uploading video to YouTube. Please wait...");
+
+    const response = await apiFetch("youtube/upload/", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        account_id: selectedYoutubeAccountId,
+        media_id: uploadedMedia.id,
+        title: youtubeTitle.trim(),
+        description: youtubeDescription,
+        privacy_status: youtubePrivacy,
+      }),
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.error || "YouTube upload failed.");
+    }
+
+    setNotice(
+      `Video published successfully! YouTube link: ${data.video_url}`
+    );
+
+    setPostStats((previous) => ({
+      ...previous,
+      total: previous.total + 1,
+      published: previous.published + 1,
+    }));
+
+  } catch (error) {
+    console.error("YouTube publishing error:", error);
+    setNotice(error.message || "YouTube publishing failed.");
+  } finally {
+    setYoutubeUploading(false);
+  }
+};
+
+
+
+
   // PREPARE POST
 const handleSubmit = async () => {
   if (!uploadedMedia) {
@@ -536,6 +648,15 @@ const handleSubmit = async () => {
     setCaption("");
 
     setSelectedPlatforms([]);
+    setSelectedYoutubeAccountId(
+  youtubeAccounts.length > 0
+    ? String(youtubeAccounts[0].id)
+    : ""
+);
+
+    setYoutubeTitle("");
+    setYoutubeDescription("");
+    setYoutubePrivacy("private");     
 
     setScheduledDate("");
 
@@ -1287,6 +1408,93 @@ if (!authToken) {
 
               </div>
 
+{/* YOUTUBE VIDEO DETAILS */}
+{selectedPlatforms.includes("youtube") && (
+  <>
+    <div className="card-divider" />
+
+    <div className="card-heading">
+      <div>
+        <h3>
+          <PlayCircle size={18} />
+          YouTube video details
+        </h3>
+        <p>Customize how your video appears on YouTube.</p>
+      </div>
+    </div>
+
+    <div className="schedule-fields">
+      <label style={{ gridColumn: "1 / -1" }}>
+        YouTube channel
+
+        <select
+          value={selectedYoutubeAccountId}
+          onChange={(event) =>
+            setSelectedYoutubeAccountId(event.target.value)
+          }
+        >
+          <option value="">Select a channel</option>
+
+          {youtubeAccounts.map((account) => (
+            <option key={account.id} value={String(account.id)}>
+              {account.channel_title}
+            </option>
+          ))}
+        </select>
+      </label>
+
+      <label style={{ gridColumn: "1 / -1" }}>
+        Video title
+
+        <input
+          type="text"
+          value={youtubeTitle}
+          onChange={(event) => setYoutubeTitle(event.target.value)}
+          placeholder="Enter your YouTube video title"
+          maxLength={100}
+        />
+      </label>
+
+      <label style={{ gridColumn: "1 / -1" }}>
+        Video description
+
+        <textarea
+          className="caption-input"
+          value={youtubeDescription}
+          onChange={(event) =>
+            setYoutubeDescription(event.target.value)
+          }
+          placeholder="Write your YouTube video description..."
+          maxLength={5000}
+          rows={5}
+        />
+      </label>
+
+      <label style={{ gridColumn: "1 / -1" }}>
+        Video visibility
+
+        <select
+          value={youtubePrivacy}
+          onChange={(event) => setYoutubePrivacy(event.target.value)}
+        >
+          <option value="private">Private</option>
+          <option value="unlisted">Unlisted</option>
+          <option value="public">Public</option>
+        </select>
+      </label>
+    </div>
+
+    {youtubeAccounts.length === 0 && (
+      <p className="integration-warning">
+        <AlertCircle size={15} />
+        No YouTube channel connected. Connect one in Settings first.
+      </p>
+    )}
+  </>
+)}
+
+
+
               <div className="card-divider" />
 
               {/* PUBLISHING OPTIONS */}
@@ -1400,26 +1608,39 @@ if (!authToken) {
                 </button>
 
                 <button
-                  className="primary-button publish-button"
-                  onClick={handleSubmit}
-                  disabled={uploading || savingPost}
-                >
+                    className="primary-button publish-button"
+                    onClick={() =>
+                    publishingMode === "now" &&
+                    selectedPlatforms.includes("youtube")
+                    ? handleYouTubePublish()
+                    : handleSubmit()
+                     }
+                    disabled={uploading || savingPost || youtubeUploading}
+                    >
 
-                  {savingPost ? (
-  "Saving..."
-) : (
-  <>
-    {publishingMode === "now" ? (
-      <Send size={17} />
-    ) : (
-      <CalendarDays size={17} />
-    )}
-
-    {publishingMode === "now"
-      ? "Save as draft"
-      : "Schedule post"}
-  </>
-)}
+                  {youtubeUploading ? (
+                    "Uploading to YouTube..."
+                    ) : savingPost ? (
+                     "Saving..."
+                    ) : (
+                    <>
+                    {publishingMode === "now" ? (
+                    selectedPlatforms.includes("youtube") ? (
+                    <PlayCircle size={17} />
+                    ) : (
+                     <Send size={17} />
+                   )
+                    ) : (
+                   <CalendarDays size={17} />
+                 )}
+ 
+                   {publishingMode === "now"
+                      ? selectedPlatforms.includes("youtube")
+                    ? "Publish to YouTube"
+                    : "Save as draft"
+                   : "Schedule post"}
+                   </>
+                    )}
 
                 </button>
 
