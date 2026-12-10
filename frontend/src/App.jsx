@@ -1,9 +1,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import {
-  LayoutDashboard,CalendarDays, Send, Image, Settings, Plus, Users, Music2,LogOut,
+  LayoutDashboard,CalendarDays, Send, Image,Video, Settings, Plus, Users, Music2,LogOut,
    UploadCloud, PlayCircle,Camera, Clock3, CheckCircle2,AlertCircle,X,FileVideo2,
-   Sparkles, BarChart3, Link2, Hash, Eye, MoreHorizontal, Search,Bell,ChevronDown
+   Sparkles, BarChart3, Link2, Hash, Eye, MoreHorizontal, Search,Bell,ChevronDown,  Instagram,
 } from "lucide-react";
 
 import "./App.css";
@@ -58,7 +58,11 @@ const navigation = [
 ];
 
 function App() {
-  const [activePage, setActivePage] = useState("Overview");
+  const [activePage, setActivePage] = useState(() =>
+  new URLSearchParams(window.location.search).get("instagram") === "connected"
+    ? "Settings"
+    : "Overview"
+);
 
 const [authToken, setAuthToken] = useState(() =>
   sessionStorage.getItem("socialflow_token")
@@ -89,12 +93,59 @@ const [authChecking, setAuthChecking] = useState(() =>
   const [youtubeDescription, setYoutubeDescription] = useState("");
   const [youtubePrivacy, setYoutubePrivacy] = useState("private");
   const [youtubeUploading, setYoutubeUploading] = useState(false);
+  
+  // INSTAGRAM PUBLISHING STATE
+const [instagramAccounts, setInstagramAccounts] = useState([]);
+const [selectedInstagramAccountId, setSelectedInstagramAccountId] = useState("");
+const [instagramPublishing, setInstagramPublishing] = useState(false);
+
+
+
+// LOAD CONNECTED INSTAGRAM ACCOUNTS
+useEffect(() => {
+  if (!authToken) {
+    setInstagramAccounts([]);
+    setSelectedInstagramAccountId("");
+    return;
+  }
+
+  const loadInstagramAccounts = async () => {
+    try {
+      const response = await apiFetch("instagram/status/");
+
+      if (!response.ok) {
+        throw new Error("Could not load Instagram accounts.");
+      }
+
+      const data = await response.json();
+
+      setInstagramAccounts(data);
+
+      if (data.length > 0) {
+        setSelectedInstagramAccountId((previous) =>
+          previous || String(data[0].id)
+        );
+      } else {
+        setSelectedInstagramAccountId("");
+      }
+    } catch (error) {
+      console.error("Instagram accounts loading error:", error);
+    }
+  };
+
+  loadInstagramAccounts();
+}, [authToken]);
+
 
 
   const [file, setFile] = useState(null);
   const [mediaItems, setMediaItems] = useState([]);
   const [uploadedMedia, setUploadedMedia] = useState(null);
-
+  const [selectedCarouselMedia, setSelectedCarouselMedia] = useState([]);
+  const [showMediaPreview, setShowMediaPreview] = useState(false);
+  const [previewCarouselIndex, setPreviewCarouselIndex] = useState(0);
+  const [selectingMedia, setSelectingMedia] = useState(false); 
+  const [selectingCarouselMedia, setSelectingCarouselMedia] = useState(false);
   const [uploading, setUploading] = useState(false);
   const [savingPost, setSavingPost] = useState(false);
   const [deletingId, setDeletingId] = useState(null);
@@ -108,6 +159,17 @@ const [authChecking, setAuthChecking] = useState(() =>
   const [scheduledTime, setScheduledTime] = useState("");
 
   const [notice, setNotice] = useState("");
+  const [instagramNotice, setInstagramNotice] = useState("");
+
+useEffect(() => {
+  const params = new URLSearchParams(window.location.search);
+
+  if (params.get("instagram") === "connected") {
+    setInstagramNotice("Instagram account connected successfully!");
+
+    window.history.replaceState({}, "", window.location.pathname);
+  }
+}, []);
 
   const [previewUrl, setPreviewUrl] = useState("");
 
@@ -502,6 +564,184 @@ const handleYouTubePublish = async () => {
   }
 };
 
+// PUBLISH IMAGE TO INSTAGRAM
+const handleInstagramPublish = async () => {
+  if (!uploadedMedia || uploadedMedia.media_type !== "image") {
+    setNotice("Please upload or select an image to publish on Instagram.");
+    return;
+  }
+
+  if (!selectedInstagramAccountId) {
+    setNotice("Please connect and select an Instagram account first.");
+    return;
+  }
+
+  try {
+    setInstagramPublishing(true);
+    setNotice("Publishing image to Instagram. Please wait...");
+
+    const response = await apiFetch("instagram/publish-image/", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        account_id: selectedInstagramAccountId,
+        media_id: uploadedMedia.id,
+        caption: caption,
+      }),
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        data.error || data.message || "Instagram publishing failed."
+      );
+    }
+
+    setNotice(
+      `Image published successfully to Instagram @${data.username}!`
+    );
+
+    setPostStats((previous) => ({
+      ...previous,
+      total: previous.total + 1,
+      published: previous.published + 1,
+    }));
+
+  } catch (error) {
+    console.error("Instagram publishing error:", error);
+    setNotice(error.message || "Could not publish to Instagram.");
+  } finally {
+    setInstagramPublishing(false);
+  }
+};
+
+
+
+
+
+
+// PUBLISH REEL TO INSTAGRAM
+const handleInstagramReelPublish = async () => {
+  if (!uploadedMedia || uploadedMedia.media_type !== "video") {
+    setNotice("Please upload or select a video to publish as an Instagram Reel.");
+    return;
+  }
+
+  if (!selectedInstagramAccountId) {
+    setNotice("Please connect and select an Instagram account first.");
+    return;
+  }
+
+  try {
+    setInstagramPublishing(true);
+    setNotice("Publishing Reel to Instagram. Video processing may take several minutes...");
+
+    const response = await apiFetch("instagram/publish-reel/", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        account_id: selectedInstagramAccountId,
+        media_id: uploadedMedia.id,
+        caption: caption,
+      }),
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        data.error || data.message || "Instagram Reel publishing failed."
+      );
+    }
+
+    setNotice(
+      `Reel published successfully to Instagram @${data.username}!`
+    );
+
+    setPostStats((previous) => ({
+      ...previous,
+      total: previous.total + 1,
+      published: previous.published + 1,
+    }));
+
+  } catch (error) {
+    console.error("Instagram Reel publishing error:", error);
+    setNotice(error.message || "Could not publish Reel to Instagram.");
+  } finally {
+    setInstagramPublishing(false);
+  }
+};
+
+
+// PUBLISH CAROUSEL TO INSTAGRAM
+const handleInstagramCarouselPublish = async () => {
+  if (
+    selectedCarouselMedia.length < 2 ||
+    selectedCarouselMedia.length > 10
+  ) {
+    setNotice("Please select between 2 and 10 images for your carousel.");
+    return;
+  }
+
+  if (!selectedInstagramAccountId) {
+    setNotice("Please connect and select an Instagram account first.");
+    return;
+  }
+
+  if (!caption.trim()) {
+    setNotice("Please write a caption for your carousel.");
+    return;
+  }
+
+  try {
+    setInstagramPublishing(true);
+    setNotice("Publishing your Instagram carousel. Please wait...");
+
+    const response = await apiFetch("instagram/publish-carousel/", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        account_id: selectedInstagramAccountId,
+        media_ids: selectedCarouselMedia.map((item) => item.id),
+        caption: caption.trim(),
+      }),
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(
+        data.error || data.message || "Instagram carousel publishing failed."
+      );
+    }
+
+    setNotice(
+      `Carousel published successfully to Instagram @${data.username}!`
+    );
+
+    setPostStats((previous) => ({
+      ...previous,
+      total: previous.total + 1,
+      published: previous.published + 1,
+    }));
+
+  } catch (error) {
+    console.error("Instagram carousel publishing error:", error);
+    setNotice(error.message || "Could not publish carousel to Instagram.");
+  } finally {
+    setInstagramPublishing(false);
+  }
+};
+
+
+
 
 
 
@@ -641,9 +881,14 @@ const handleSubmit = async () => {
 
   // CLEAR COMPOSER
   const clearComposer = () => {
-    setFile(null);
+  setFile(null);
 
-    setUploadedMedia(null);
+  setUploadedMedia(null);
+  setSelectedCarouselMedia([]);
+  setSelectingCarouselMedia(false);
+  setSelectingMedia(false);
+
+  setCaption("");
 
     setCaption("");
 
@@ -671,7 +916,10 @@ const handleSubmit = async () => {
     }
   };
 
-  const isVideo = file?.type.startsWith("video/");
+  const isVideo =
+  file
+    ? file.type.startsWith("video/")
+    : uploadedMedia?.media_type === "video";
 
   
   // DETECT PASSWORD RESET URL
@@ -959,9 +1207,13 @@ if (!authToken) {
 ) : activePage === "Analytics" ? (
   <AnalyticsPage />
 ) : activePage === "Settings" ? (
- <SettingsPage
+
+
+
+<SettingsPage
   appearance={theme}
   setAppearance={setTheme}
+  instagramNotice={instagramNotice}
   onUserUpdated={(updatedUser) => {
     setCurrentUser((previous) => ({
       ...previous,
@@ -971,20 +1223,51 @@ if (!authToken) {
 />
 ) : activePage === "Media Library" ? (
             <section style={{ marginTop: "30px" }}>
-              <div className="section-heading">
-                <div>
-                  <h2>Your media library</h2>
-                  <p>All images and videos uploaded to your workspace.</p>
-                </div>
 
-                <button
-                  className="primary-button"
-                  onClick={() => setActivePage("Create Post")}
-                >
-                  <Plus size={18} />
-                  Upload media
-                </button>
-              </div>
+
+           
+<div className="section-heading">
+  <div>
+    <h2>Your media library</h2>
+    <p>All images and videos uploaded to your workspace.</p>
+  </div>
+
+  <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+    {selectingCarouselMedia && (
+      <button
+        className="primary-button"
+        onClick={() => {
+          if (selectedCarouselMedia.length < 2) {
+            setNotice("Please select at least 2 images for your carousel.");
+            return;
+          }
+
+          setSelectingCarouselMedia(false);
+          setActivePage("Create Post");
+          setUploadedMedia(null);
+          setFile(null);
+          setNotice(`${selectedCarouselMedia.length} images selected for your carousel.`);
+        }}
+      >
+        <CheckCircle2 size={17} />
+        Done Selecting ({selectedCarouselMedia.length})
+      </button>
+    )}
+
+    <button
+      className="primary-button"
+      onClick={() => {
+        setSelectingMedia(false);
+        setSelectingCarouselMedia(false);
+        setActivePage("Create Post");
+      }}
+    >
+      <Plus size={18} />
+      Upload media
+    </button>
+  </div>
+</div>
+
 
               <div
                 style={{
@@ -1124,6 +1407,62 @@ if (!authToken) {
                           Uploaded: {new Date(item.uploaded_at).toLocaleDateString()}
                         </p>
 
+
+
+{selectingMedia && (
+  <button
+    className="primary-button"
+    style={{ width: "100%", marginTop: "10px" }}
+    onClick={() => {
+      setUploadedMedia(item);
+      setFile(null);
+      setSelectingMedia(false);
+      setActivePage("Create Post");
+      setNotice("Media selected from your library.");
+
+      if (fileInputRef.current) {
+        fileInputRef.current.value = "";
+      }
+    }}
+  >
+    <CheckCircle2 size={16} />
+    Select this media
+  </button>
+)}
+
+{selectingCarouselMedia && item.media_type === "image" && (
+  <button
+    className="primary-button"
+    style={{ width: "100%", marginTop: "10px" }}
+    onClick={() => {
+      setSelectedCarouselMedia((previous) => {
+        const alreadySelected = previous.some(
+          (media) => media.id === item.id
+        );
+
+        if (alreadySelected) {
+          return previous.filter((media) => media.id !== item.id);
+        }
+
+        if (previous.length >= 10) {
+          setNotice("You can select a maximum of 10 images.");
+          return previous;
+        }
+
+        return [...previous, item];
+      });
+    }}
+  >
+    {selectedCarouselMedia.some((media) => media.id === item.id)
+      ? "Remove from carousel"
+      : "Add to carousel"}
+  </button>
+)}
+
+
+
+
+
                         <button
                           className="secondary-button"
                           disabled={deletingId === item.id}
@@ -1186,7 +1525,7 @@ if (!authToken) {
                   </p>
                 </div>
 
-                {file && (
+               {(file || uploadedMedia) && ( 
                   <button
                     className="remove-file"
                     onClick={() => {
@@ -1209,7 +1548,7 @@ if (!authToken) {
               <div
                 className={`upload-area ${
                   dragging ? "dragging" : ""
-                } ${file ? "has-file" : ""}`}
+                } ${file || uploadedMedia ? "has-file" : ""}`}
 
                 onDragOver={(event) => {
                   event.preventDefault();
@@ -1239,78 +1578,140 @@ if (!authToken) {
                     handleFile(selectedFile);
                   }}
                 />
+  
+{selectedCarouselMedia.length >= 2 ? (
+  <div className="file-preview" style={{ display: "block" }}>
+    <strong>
+      Instagram Carousel ({selectedCarouselMedia.length} images)
+    </strong>
 
-               {file && previewUrl ? (
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+        gap: "8px",
+        marginTop: "12px",
+      }}
+    >
+      {selectedCarouselMedia.map((media, index) => (
+        <div key={media.id} style={{ position: "relative" }}>
+          <img
+  src={media.file}
+  alt={`Carousel preview ${index + 1}`}
+  onClick={() => {
+    setPreviewCarouselIndex(index);
+    setShowMediaPreview(true);
+  }}
+  style={{
+    width: "100%",
+    aspectRatio: "1",
+    objectFit: "contain",
+    display: "block",
+    cursor: "zoom-in",
+    background: "#08090f",
+  }}
+/>
+          <span
+            style={{
+              position: "absolute",
+              top: "5px",
+              left: "5px",
+              background: "#111827",
+              color: "white",
+              borderRadius: "5px",
+              padding: "2px 6px",
+              fontSize: "11px",
+            }}
+          >
+            {index + 1}
+          </span>
+        </div>
+      ))}
+    </div>
+  </div>
+) : (file && previewUrl) || uploadedMedia ? (
+  <div className="file-preview">
+    {isVideo ? (
+      <video
+        src={file && previewUrl ? previewUrl : uploadedMedia.file}
+        controls
+      />
+    ) : (
+      <img
+        src={file && previewUrl ? previewUrl : uploadedMedia.file}
+        alt="Upload preview"
+      />
+    )}
 
-                  <div className="file-preview">
+    <div className="file-details">
+      <strong>{file?.name || uploadedMedia?.title}</strong>
+      <span>
+        {((file?.size ?? uploadedMedia?.file_size ?? 0) / (1024 * 1024)).toFixed(2)} MB
+      </span>
+    </div>
 
-                    {isVideo ? (
-                      <video
-                        src={previewUrl}
-                        controls
-                      />
-                    ) : (
-                      <img
-                        src={previewUrl}
-                        alt="Upload preview"
-                      />
-                    )}
+    <span className="file-ready">
+      {uploading ? "Uploading..." : uploadedMedia ? (
+        <>
+          <CheckCircle2 size={15} /> Uploaded
+        </>
+      ) : "Selected"}
+    </span>
+  </div>
+) : (
+  <>
+    <div className="upload-icon">
+      <UploadCloud size={30} />
+    </div>
 
-                    <div className="file-details">
+    <h4>Drop your content here</h4>
+    <p>
+      or <span>browse files</span> from your computer
+    </p>
 
-                      <strong>{file.name}</strong>
+    <div className="upload-formats">
+      <span>MP4</span>
+      <span>MOV</span>
+      <span>PNG</span>
+      <span>JPG</span>
+    </div>
 
-                      <span>
-                        {(file.size / (1024 * 1024)).toFixed(2)} MB
-                      </span>
+    <small>Images and videos supported</small>
+  </>
+)}
 
-                    </div>
-
-                    <span className="file-ready">
-
-                      {uploading ? (
-                        "Uploading..."
-                      ) : uploadedMedia ? (
-                        <>
-                          <CheckCircle2 size={15} />
-                          Uploaded
-                        </>
-                      ) : (
-                        "Selected"
-                      )}
-
-                    </span>
-
-                  </div>
-
-                ) : (
-
-                  <>
-                    <div className="upload-icon">
-                      <UploadCloud size={30} />
-                    </div>
-
-                    <h4>Drop your content here</h4>
-
-                    <p>
-                      or <span>browse files</span> from your computer
-                    </p>
-
-                    <div className="upload-formats">
-                      <span>MP4</span>
-                      <span>MOV</span>
-                      <span>PNG</span>
-                      <span>JPG</span>
-                    </div>
-
-                    <small>
-                      Images and videos supported
-                    </small>
-                  </>
-
-                )}
 
               </div>
+<button
+  type="button"
+  className="media-library-toggle"
+  onClick={() => {
+    setSelectingMedia(true);
+    setActivePage("Media Library");
+  }}
+>
+  <Image size={17} />
+  Choose from Media Library
+</button>
+
+<button
+  className="secondary-button"
+  style={{ width: "100%", marginTop: "10px" }}
+  onClick={() => {
+    setSelectingCarouselMedia(true);
+    setSelectingMedia(false);
+    setSelectedCarouselMedia([]);
+    setActivePage("Media Library");
+  }}
+>
+  <Image size={17} />
+  Select Carousel Images (2–10)
+</button>
+
+
+
+
+
 
               <div className="card-divider" />
 
@@ -1495,6 +1896,60 @@ if (!authToken) {
 
 
 
+
+{/* INSTAGRAM IMAGE DETAILS */}
+{selectedPlatforms.includes("instagram") && (
+  <>
+    <div className="card-divider" />
+
+    <div className="card-heading">
+      <div>
+        <h3>
+          <Instagram size={18} />
+          Instagram post details
+        </h3>
+        <p>Choose the Instagram account for your image post.</p>
+      </div>
+    </div>
+
+    <div className="schedule-fields">
+      <label style={{ gridColumn: "1 / -1" }}>
+        Instagram account
+
+        <select
+          value={selectedInstagramAccountId}
+          onChange={(event) =>
+            setSelectedInstagramAccountId(event.target.value)
+          }
+        >
+          <option value="">Select an Instagram account</option>
+
+          {instagramAccounts.map((account) => (
+            <option key={account.id} value={String(account.id)}>
+              @{account.username}
+            </option>
+          ))}
+        </select>
+      </label>
+    </div>
+
+    {instagramAccounts.length === 0 && (
+      <p className="integration-warning">
+        <AlertCircle size={15} />
+        No Instagram account connected. Connect one in Settings first.
+      </p>
+    )}
+
+    <p className="integration-warning">
+  {isVideo
+    ? "Videos will be published as Instagram Reels."
+    : "Images will be published as Instagram image posts."}
+</p>
+  </>
+)}
+
+
+
               <div className="card-divider" />
 
               {/* PUBLISHING OPTIONS */}
@@ -1607,42 +2062,76 @@ if (!authToken) {
                   Clear
                 </button>
 
-                <button
-                    className="primary-button publish-button"
-                    onClick={() =>
-                    publishingMode === "now" &&
-                    selectedPlatforms.includes("youtube")
-                    ? handleYouTubePublish()
-                    : handleSubmit()
-                     }
-                    disabled={uploading || savingPost || youtubeUploading}
-                    >
+              <button
+  className="primary-button publish-button"
+  onClick={() => {
+    if (publishingMode !== "now") {
+      handleSubmit();
+      return;
+    }
 
-                  {youtubeUploading ? (
-                    "Uploading to YouTube..."
-                    ) : savingPost ? (
-                     "Saving..."
-                    ) : (
-                    <>
-                    {publishingMode === "now" ? (
-                    selectedPlatforms.includes("youtube") ? (
-                    <PlayCircle size={17} />
-                    ) : (
-                     <Send size={17} />
-                   )
-                    ) : (
-                   <CalendarDays size={17} />
-                 )}
- 
-                   {publishingMode === "now"
-                      ? selectedPlatforms.includes("youtube")
-                    ? "Publish to YouTube"
-                    : "Save as draft"
-                   : "Schedule post"}
-                   </>
-                    )}
+    if (selectedPlatforms.length > 1) {
+      setNotice(
+        "Please select only one platform for immediate publishing."
+      );
+      return;
+    }
 
-                </button>
+    if (selectedPlatforms.includes("youtube")) {
+      handleYouTubePublish();
+      return;
+    }
+
+    if (selectedPlatforms.includes("instagram")) {
+  if (selectedCarouselMedia.length >= 2) {
+    handleInstagramCarouselPublish();
+  } else if (uploadedMedia?.media_type === "video") {
+    handleInstagramReelPublish();
+  } else {
+    handleInstagramPublish();
+  }
+  return;
+}
+
+    handleSubmit();
+  }}
+  disabled={
+    uploading ||
+    savingPost ||
+    youtubeUploading ||
+    instagramPublishing
+  }
+>
+  {youtubeUploading ? (
+    "Uploading to YouTube..."
+  ) : instagramPublishing ? (
+    "Publishing to Instagram..."
+  ) : savingPost ? (
+    "Saving..."
+  ) : (
+    <>
+      {publishingMode === "schedule" ? (
+        <CalendarDays size={17} />
+      ) : selectedPlatforms.includes("youtube") ? (
+        <PlayCircle size={17} />
+      ) : (
+        <Send size={17} />
+      )}
+
+      {publishingMode === "schedule"
+        ? "Schedule post"
+        : selectedPlatforms.includes("youtube")
+        ? "Publish to YouTube"
+        : selectedPlatforms.includes("instagram")
+        ? selectedCarouselMedia.length >= 2
+        ? "Publish carousel to Instagram"
+        : uploadedMedia?.media_type === "video"
+        ? "Publish Reel to Instagram"
+        : "Publish image to Instagram"
+        : "Save as draft"}
+    </>
+  )}
+</button>
 
               </div>
 
@@ -1731,43 +2220,203 @@ if (!authToken) {
 
                 </div>
 
-                <div className="preview-window">
+             <div className="preview-window">
 
-                  {file && previewUrl ? (
+  {selectedCarouselMedia.length >= 2 ? (
 
-                    isVideo ? (
-                      <video
-                        src={previewUrl}
-                        controls
-                      />
-                    ) : (
-                      <img
-                        src={previewUrl}
-                        alt="Post preview"
-                      />
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+        gap: "5px",
+        padding: "8px",
+      }}
+    >
+      {selectedCarouselMedia.map((media, index) => (
+        <div
+          key={media.id}
+          style={{
+            position: "relative",
+            overflow: "hidden",
+            borderRadius: "8px",
+          }}
+        >
+         
+<img
+  src={media.file}
+  alt={`Carousel preview ${index + 1}`}
+  onClick={() => {
+    setPreviewCarouselIndex(index);
+    setShowMediaPreview(true);
+  }}
+  style={{
+    width: "100%",
+    aspectRatio: "1",
+    objectFit: "contain",
+    display: "block",
+    cursor: "zoom-in",
+    background: "#08090f",
+  }}
+/>
+
+
+          <span
+            style={{
+              position: "absolute",
+              top: "6px",
+              left: "6px",
+              background: "#111827",
+              color: "white",
+              padding: "3px 7px",
+              borderRadius: "5px",
+              fontSize: "11px",
+            }}
+          >
+            {index + 1}
+          </span>
+        </div>
+      ))}
+    </div>
+
+  ) : (file && previewUrl) || uploadedMedia ? (
+
+    isVideo ? (
+      <video
+        src={file && previewUrl ? previewUrl : uploadedMedia.file}
+        controls
+        onClick={() => setShowMediaPreview(true)}
+      />
+    ) : (
+      <img
+        src={file && previewUrl ? previewUrl : uploadedMedia.file}
+        alt="Post preview"
+        onClick={() => setShowMediaPreview(true)}
+        style={{ cursor: "zoom-in" }}
+      />
+    )
+
+  ) : (
+
+    <div className="empty-preview">
+      <div className="preview-placeholder-icon">
+        <FileVideo2 size={30} />
+      </div>
+
+      <strong>Your content will appear here</strong>
+
+      <span>
+        Upload an image or video to see a preview.
+      </span>
+    </div>
+
+  )}
+
+</div>
+
+
+
+{showMediaPreview &&
+  (selectedCarouselMedia.length >= 2 ||
+    (file && previewUrl) ||
+    uploadedMedia) && (
+    <div
+      className="media-lightbox"
+      onClick={() => setShowMediaPreview(false)}
+    >
+      <button
+        className="lightbox-close"
+        onClick={() => setShowMediaPreview(false)}
+      >
+        <X size={26} />
+      </button>
+
+      <div
+        className="lightbox-content"
+        onClick={(e) => e.stopPropagation()}
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: "15px",
+        }}
+      >
+        {selectedCarouselMedia.length >= 2 ? (
+          <>
+            <img
+              src={
+                selectedCarouselMedia[previewCarouselIndex]?.file
+              }
+              alt={`Carousel image ${previewCarouselIndex + 1}`}
+              style={{
+                maxWidth: "85vw",
+                maxHeight: "75vh",
+                width: "auto",
+                height: "auto",
+                objectFit: "contain",
+                borderRadius: "10px",
+              }}
+            />
+
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "25px",
+              }}
+            >
+              <button
+                className="secondary-button"
+                disabled={previewCarouselIndex === 0}
+                onClick={() =>
+                  setPreviewCarouselIndex((index) =>
+                    Math.max(0, index - 1)
+                  )
+                }
+              >
+                Previous
+              </button>
+
+              <strong>
+                {previewCarouselIndex + 1} / {selectedCarouselMedia.length}
+              </strong>
+
+              <button
+                className="secondary-button"
+                disabled={
+                  previewCarouselIndex ===
+                  selectedCarouselMedia.length - 1
+                }
+                onClick={() =>
+                  setPreviewCarouselIndex((index) =>
+                    Math.min(
+                      selectedCarouselMedia.length - 1,
+                      index + 1
                     )
+                  )
+                }
+              >
+                Next
+              </button>
+            </div>
+          </>
+        ) : isVideo ? (
+          <video
+            src={file && previewUrl ? previewUrl : uploadedMedia.file}
+            controls
+            autoPlay
+          />
+        ) : (
+          <img
+            src={file && previewUrl ? previewUrl : uploadedMedia.file}
+            alt="Full media preview"
+          />
+        )}
+      </div>
+    </div>
+  )}
 
-                  ) : (
 
-                    <div className="empty-preview">
 
-                      <div className="preview-placeholder-icon">
-                        <FileVideo2 size={30} />
-                      </div>
-
-                      <strong>
-                        Your content will appear here
-                      </strong>
-
-                      <span>
-                        Upload an image or video to see a preview.
-                      </span>
-
-                    </div>
-
-                  )}
-
-                </div>
 
                 <div className="preview-caption">
 

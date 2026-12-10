@@ -125,6 +125,7 @@ class ScheduledPostSerializer(serializers.ModelSerializer):
             'media',
             'media_details',
             'platforms',
+            'platform_results',
             'scheduled_at',
             'status',
             'created_at',
@@ -134,6 +135,7 @@ class ScheduledPostSerializer(serializers.ModelSerializer):
         read_only_fields = [
             'id',
             'media_details',
+            'platform_results',
             'created_at',
             'updated_at'
         ]

@@ -13,12 +13,18 @@ import {
   Lock,
   CheckCircle2,
   Youtube,
+  Instagram,
 } from "lucide-react";
 
 import { apiFetch } from "./api";
 import "./SettingsPage.css";
 
-function SettingsPage({ appearance, setAppearance, onUserUpdated }) {
+function SettingsPage({
+  appearance,
+  setAppearance,
+  onUserUpdated,
+  instagramNotice,
+}) {
   const [activeTab, setActiveTab] = useState("profile");
 
   // PASSWORD STATUS
@@ -61,7 +67,11 @@ const [youtubeAccounts, setYoutubeAccounts] = useState([]);
 const [youtubeLoading, setYoutubeLoading] = useState(true);
 const [youtubeConnecting, setYoutubeConnecting] = useState(false);
 const [youtubeDisconnecting, setYoutubeDisconnecting] = useState(null);
-
+// INSTAGRAM ACCOUNT STATE
+const [instagramAccounts, setInstagramAccounts] = useState([]);
+const [instagramLoading, setInstagramLoading] = useState(true);
+const [instagramConnecting, setInstagramConnecting] = useState(false);
+const [instagramDisconnecting, setInstagramDisconnecting] = useState(null);
 
 
   // LOAD PASSWORD STATUS
@@ -190,6 +200,40 @@ useEffect(() => {
 }, []);
 
 
+// LOAD CONNECTED INSTAGRAM ACCOUNTS
+useEffect(() => {
+  let active = true;
+
+  const loadInstagramAccounts = async () => {
+    try {
+      const response = await apiFetch("instagram/status/");
+
+      if (!response.ok) {
+        throw new Error("Could not load connected Instagram accounts.");
+      }
+
+      const data = await response.json();
+
+      if (active) {
+        setInstagramAccounts(data);
+      }
+    } catch (error) {
+      if (active) {
+        console.error("Instagram account error:", error);
+      }
+    } finally {
+      if (active) {
+        setInstagramLoading(false);
+      }
+    }
+  };
+
+  loadInstagramAccounts();
+
+  return () => {
+    active = false;
+  };
+}, []);
 
 
   // SETTINGS TABS
@@ -338,6 +382,37 @@ useEffect(() => {
     } catch (error) {
       setNotice(error.message);
       setYoutubeConnecting(false);
+    }
+  };
+
+
+
+    // CONNECT INSTAGRAM ACCOUNT
+  const handleConnectInstagram = async () => {
+    try {
+      setInstagramConnecting(true);
+      setNotice("");
+
+      const response = await apiFetch("instagram/connect/", {
+        method: "POST",
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(
+          data.error || "Could not start Instagram connection."
+        );
+      }
+
+      if (!data.authorization_url) {
+        throw new Error("Instagram authorization URL was not returned.");
+      }
+
+      window.location.href = data.authorization_url;
+    } catch (error) {
+      setNotice(error.message);
+      setInstagramConnecting(false);
     }
   };
 
@@ -832,7 +907,66 @@ useEffect(() => {
   </button>
 </div>
 
+{/* INSTAGRAM ACCOUNT CONNECTION */}
+<div className="youtube-connection-section">
+  {instagramNotice && (
+  <div className="notice">
+    <CheckCircle2 size={17} />
+    <span>{instagramNotice}</span>
+  </div>
+)}
+  <div className="settings-panel-heading">
+    <h3>Instagram</h3>
+    <p>Connect your professional Instagram account to publish through SocialFlow.</p>
+  </div>
 
+  <div className="settings-account-item">
+    <div className="settings-account-icon">
+      <Instagram size={20} />
+    </div>
+
+    <div className="youtube-account-info">
+      <strong>Instagram</strong>
+      <p>Connect and manage your Instagram account.</p>
+    </div>
+  </div>
+
+
+
+  {instagramLoading ? (
+  <p className="youtube-empty-message">
+    Loading Instagram connections...
+  </p>
+) : instagramAccounts.length === 0 ? (
+  <p className="youtube-empty-message">
+    No Instagram accounts connected yet.
+  </p>
+) : (
+  <div className="youtube-account-list">
+    {instagramAccounts.map((account) => (
+      <div className="youtube-connected-account" key={account.id}>
+        <div className="youtube-connected-details">
+          <strong>@{account.username}</strong>
+          <span>Instagram ID: {account.instagram_user_id}</span>
+          <span className="youtube-connected-status">Connected</span>
+        </div>
+      </div>
+    ))}
+  </div>
+)}
+
+  <button
+    type="button"
+    className="primary-button youtube-connect-button"
+    onClick={handleConnectInstagram}
+    disabled={instagramConnecting}
+  >
+    <Instagram size={17} />
+    {instagramConnecting
+      ? "Connecting..."
+      : "Connect Instagram Account"}
+  </button>
+</div>
 
 
               <div className="settings-account-warning">

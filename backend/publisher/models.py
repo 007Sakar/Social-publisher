@@ -66,6 +66,7 @@ class ScheduledPost(models.Model):
     )
 
     platforms = models.JSONField(default=list)
+    platform_results = models.JSONField(default=dict, blank=True)
 
     scheduled_at = models.DateTimeField(
         null=True,
@@ -140,3 +141,38 @@ class YouTubeAccount(models.Model):
 
     def __str__(self):
         return f"{self.channel_title} ({self.owner.username})"
+
+class InstagramAccount(models.Model):
+    owner = models.ForeignKey(
+        'auth.User',
+        on_delete=models.CASCADE,
+        related_name='instagram_accounts'
+    )
+
+    instagram_user_id = models.CharField(max_length=255)
+    username = models.CharField(max_length=255)
+
+    business_id = models.CharField(max_length=255, default="")
+    configuration_id = models.CharField(max_length=255, default="")
+
+    # Store the access token encrypted, never as plain text.
+    encrypted_access_token = models.TextField()
+
+    token_expiry = models.DateTimeField(
+        null=True,
+        blank=True
+    )
+
+    connected_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(
+                fields=['owner', 'instagram_user_id'],
+                name='unique_instagram_account_per_user'
+            )
+        ]
+
+    def __str__(self):
+        return f"@{self.username} ({self.owner.username})"

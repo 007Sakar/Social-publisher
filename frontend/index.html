@@ -1,11 +1,31 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <title>SocialFlow</title>
+
+    <script>
+      window.fbAsyncInit = function () {
+        FB.init({
+          appId: "1696498945422123",
+          cookie: true,
+          xfbml: true,
+          version: "v27.0",
+        });
+      };
+    </script>
+
+    <script
+      async
+      defer
+      crossorigin="anonymous"
+      src="https://connect.facebook.net/en_US/sdk.js"
+    ></script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>

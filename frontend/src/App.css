@@ -1550,3 +1550,147 @@ border: 1px solid var(--border-color);
   background: #39394b;
   border-radius: 10px;
 }
+
+/* Media Library Picker */
+.media-library-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  margin-top: 14px;
+  border: 1px solid var(--border-color, #393447);
+  border-radius: 9px;
+  background: #211d30;
+  color: #b9a2ff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.media-library-toggle:hover {
+  background: #2c2540;
+}
+
+.media-library-picker {
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid #343044;
+  border-radius: 12px;
+  background: #171621;
+}
+
+.picker-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.picker-heading h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.picker-heading span {
+  color: #9993aa;
+  font-size: 12px;
+}
+
+.media-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.media-picker-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 105px;
+  padding: 12px;
+  border: 1px solid #393447;
+  border-radius: 10px;
+  background: #211f2d;
+  color: #d8d4e2;
+  cursor: pointer;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.media-picker-item:hover {
+  border-color: #9875ff;
+  background: #2b2540;
+}
+
+.media-picker-item.selected {
+  border-color: #9875ff;
+  background: #302647;
+  color: #bba5ff;
+}
+
+.media-picker-item span {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.empty-state {
+  color: #9993aa;
+  font-size: 13px;
+}
+
+
+
+/* Full-screen media preview */
+.media-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.lightbox-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-content img,
+.lightbox-content video {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

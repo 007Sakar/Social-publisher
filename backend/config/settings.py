@@ -29,7 +29,11 @@ if not SECRET_KEY:
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "stump-unrevised-varsity.ngrok-free.dev",
+]
 
 
 # Application definition
@@ -155,6 +159,10 @@ CORS_ALLOWED_ORIGINS = [
 ]
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+PUBLIC_MEDIA_BASE_URL = os.getenv(
+    "PUBLIC_MEDIA_BASE_URL",
+    "https://stump-unrevised-varsity.ngrok-free.dev"
+)
 # REST FRAMEWORK CONFIGURATION
 
 REST_FRAMEWORK = {

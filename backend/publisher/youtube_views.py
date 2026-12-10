@@ -4,6 +4,7 @@ import os
 import mimetypes
 
 from django.core.cache import cache
+from django.utils import timezone
 from django.shortcuts import redirect, get_object_or_404
 
 from rest_framework.views import APIView
@@ -21,7 +22,7 @@ from .youtube_utils import (
     get_youtube_credentials,
 )
 
-from .models import YouTubeAccount, Media
+from .models import YouTubeAccount, Media, ScheduledPost
 logger = logging.getLogger(__name__)
 
 FRONTEND_URL = "http://localhost:5173/"
@@ -323,6 +324,27 @@ class YouTubeUploadView(APIView):
             result = upload_request.execute()
 
             video_id = result.get("id")
+            video_url = f"https://www.youtube.com/watch?v={video_id}"
+
+            ScheduledPost.objects.create(
+                owner=request.user,
+                caption=title,
+                media=media,
+                platforms=["youtube"],
+                status="published",
+                platform_results={
+                    "youtube": {
+                        "video_id": video_id,
+                        "video_url": video_url,
+                        "title": title,
+                        "description": description,
+                        "channel_id": account.channel_id,
+                        "channel_title": account.channel_title,
+                        "privacy_status": privacy_status,
+                        "published_at": timezone.now().isoformat(),
+        }
+    }
+)
 
             logger.info(
                 "YouTube video uploaded successfully for user ID %s",

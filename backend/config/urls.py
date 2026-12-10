@@ -8,6 +8,7 @@ urlpatterns = [
     path('api/', include('publisher.urls')),
     path('api/accounts/', include('accounts.urls')),
     path('api/youtube/', include('publisher.youtube_urls')),
+    path('api/instagram/', include('publisher.instagram_urls')),
 ]
 
 if settings.DEBUG:

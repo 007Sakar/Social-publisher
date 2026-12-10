@@ -174,12 +174,38 @@ function PublishedPage() {
                   ))}
                 </div>
 
+
+
+{post.platform_results?.youtube && (
+  <div className="published-youtube-details">
+    <p>
+      <strong>Channel:</strong>{" "}
+      {post.platform_results.youtube.channel_title}
+    </p>
+
+    <a
+      href={post.platform_results.youtube.video_url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Watch on YouTube ↗
+    </a>
+  </div>
+)}
+
+
+
+
                 <div className="published-date">
-                  <CalendarDays size={15} />
-                  {post.scheduled_at
-                    ? new Date(post.scheduled_at).toLocaleString()
-                    : "Date unavailable"}
-                </div>
+                <CalendarDays size={15} />
+                       {post.platform_results?.youtube?.published_at
+                       ? new Date(
+                       post.platform_results.youtube.published_at
+                       ).toLocaleString()
+                       : post.scheduled_at
+                       ? new Date(post.scheduled_at).toLocaleString()
+                       : new Date(post.created_at).toLocaleString()}
+                   </div>
 
               </div>
 
