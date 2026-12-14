@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import { apiFetch } from "./api";
+import YourData from "./YourData";
 import "./SettingsPage.css";
 
 function SettingsPage({
@@ -722,6 +723,8 @@ useEffect(() => {
                 <h3>Account Management</h3>
                 <p>Manage your account security and access.</p>
               </div>
+
+              <YourData />
 
               <div className="settings-account-item">
                 <div className="settings-account-icon">

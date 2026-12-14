@@ -161,6 +161,26 @@ useEffect(() => {
   const [notice, setNotice] = useState("");
   const [instagramNotice, setInstagramNotice] = useState("");
 
+  useEffect(() => {
+    if (!sessionStorage.getItem("socialflow_token")) return;
+    const refresh = async () => {
+      for (const [url, save] of [
+        ["youtube/status/", setYoutubeAccounts],
+        ["instagram/status/", setInstagramAccounts],
+      ]) {
+        try {
+          const res = await apiFetch(url);
+          if (res.ok) save(await res.json());
+        } catch {
+          // keep the last known status
+        }
+      }
+    };
+    refresh();
+    window.addEventListener("focus", refresh);
+    return () => window.removeEventListener("focus", refresh);
+  }, [activePage]);
+
 useEffect(() => {
   const params = new URLSearchParams(window.location.search);
 
@@ -2155,7 +2175,7 @@ if (!authToken) {
                     <p>Manage your social platforms.</p>
                   </div>
 
-                  <button className="small-icon-button">
+                  <button className="small-icon-button" aria-label="Manage accounts" onClick={() => setActivePage("Settings")}>
                     <Plus size={18} />
                   </button>
 
@@ -2165,6 +2185,12 @@ if (!authToken) {
 
                   {platforms.map((platform) => {
                     const Icon = platform.icon;
+              const names =
+                platform.id === "youtube"
+                  ? youtubeAccounts.map((x) => x.channel_title)
+                  : platform.id === "instagram"
+                    ? instagramAccounts.map((x) => `@${x.username}`)
+                    : [];
 
                     return (
                       <div
@@ -2181,10 +2207,10 @@ if (!authToken) {
 
                         <div className="account-info">
                           <strong>{platform.name}</strong>
-                          <span>Not connected</span>
+                          <span>{names.length ? names.join(", ") : "Not connected"}</span>
                         </div>
 
-                        <span className="disconnected-dot" />
+                        <span className={names.length ? "connected-dot" : "disconnected-dot"} />
 
                       </div>
                     );
@@ -2194,14 +2220,10 @@ if (!authToken) {
 
                 <button
                   className="connect-all-button"
-                  onClick={() =>
-                    setNotice(
-                      "Social account connections will be implemented in the API integration stage."
-                    )
-                  }
+                  onClick={() => setActivePage("Settings")}
                 >
                   <Link2 size={16} />
-                  Connect accounts
+                  Manage accounts
                 </button>
 
               </div>

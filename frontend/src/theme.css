@@ -32,3 +32,8 @@ h1,h2,h3,.brand h2{font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter
 .app-shell .main-content{padding-bottom:76px}
 .jump-button{bottom:82px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.your-data{margin:20px 0;padding:18px;border:1px solid var(--border-color);border-radius:14px}
+.your-data-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border-color)}
+.your-data button{margin-top:14px}
+.app-shell .connected-account .connected-dot{width:9px;height:9px;margin-left:auto;border-radius:50%;background:#2fbf71}
+.app-shell .account-info span{overflow-wrap:anywhere}
