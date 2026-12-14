@@ -1,0 +1,72 @@
+[
+    {
+        "start": 41.83,
+        "end": 86.83,
+        "duration": 45.0,
+        "score": 8,
+        "category": "Gaming",
+        "reason": "The speaker describes a specific gaming moment with clear context.",
+        "hook": "A specific gaming moment where the speaker mentions 'generational' and 'night' in relation to gameplay.",
+        "evidence": "जेनरेश्टल नाइट मेर है के लिए के लिए कि वो जिन्द की बर तक याद लिए के लिए कि वो कुत्ते की तरा"
+    },
+    {
+        "start": 112.75,
+        "end": 157.75,
+        "duration": 45.0,
+        "score": 9,
+        "category": "Comedy",
+        "reason": "The speaker's humorous description of a chaotic situation with physical comedy elements.",
+        "hook": "The speaker's chaotic energy when describing how they were 'not good' and 'bad' in a playful way.",
+        "evidence": "तो देर प्ले हम अच्छे नहीं थे, बगड़ा भगड़ा"
+    },
+    {
+        "start": 215.99,
+        "end": 260.99,
+        "duration": 45.0,
+        "score": 8,
+        "category": "Sports",
+        "reason": "A clear sequence of actions in a game with specific terms and outcomes.",
+        "hook": "Two players execute a precise double kick move in the game.",
+        "evidence": "दो लमभी किक लगी, दो लमभी किक"
+    },
+    {
+        "start": 478.73,
+        "end": 523.73,
+        "duration": 45.0,
+        "score": 8,
+        "category": "Sports",
+        "reason": "The speaker explains football tactics with specific examples and statistical evidence.",
+        "hook": "How the right risk management in football leads to winning, with statistical proof",
+        "evidence": "विनिश्यस जॉन्यर, हमारी प्रसिंग, हमारी ताइमिंग of releasing the ball, हम जैसे आपने बाल रख पाते हैं, with the right amount of risk, वो खतर नाके, and clinicality तो अलग लवल पी हैं, and here statistically पी इस्टिस्टिक लिए प्रुवन हो लोंडो"
+    },
+    {
+        "start": 587.25,
+        "end": 632.25,
+        "duration": 45.0,
+        "score": 8,
+        "category": "Reactions",
+        "reason": "Repetition of 'You need to respect' with increasing urgency in the dialogue.",
+        "hook": "Repeating 'You need to respect' with growing intensity",
+        "evidence": "You need to respect, या तो तो मेरे प्लैन आसा औ़ तो तब फ्लेडे आसी हॉ, You need to respect."
+    },
+    {
+        "start": 675.49,
+        "end": 720.49,
+        "duration": 45.0,
+        "score": 8,
+        "category": "Comedy",
+        "reason": "The speaker says 'भाई कुत्ता बना हैज्या दीज़ते है यार क्या केपप्फल कीस आलो' which is a humorous, unclear phrase that creates a funny moment.",
+        "hook": "A confusing phrase that makes viewers curious about the context",
+        "evidence": "भाई कुत्ता बना हैज्या दीज़ते है यार क्या केपप्फल कीस आलो"
+    },
+    {
+        "start": 915.09,
+        "end": 960.09,
+        "duration": 45.0,
+        "score": 7,
+        "category": "Education",
+        "reason": "The speaker explains a basic concept with practical examples.",
+        "hook": "How does the speaker explain basic concepts using simple examples?",
+        "evidence": "जो हरामी नो रोंशिल्न से बेसिक्स भुधवाल के अच्छे करते हों"
+    }
+]

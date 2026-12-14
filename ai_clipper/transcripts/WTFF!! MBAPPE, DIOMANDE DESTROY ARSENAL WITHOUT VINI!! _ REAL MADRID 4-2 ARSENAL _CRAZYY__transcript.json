@@ -1,0 +1,4326 @@
+{
+  "file": "WTFF!! MBAPPE, DIOMANDE DESTROY ARSENAL WITHOUT VINI!! _ REAL MADRID 4-2 ARSENAL _CRAZYY_.mp4",
+  "model": "medium",
+  "language": "hi",
+  "duration": 973.73,
+  "processing_time": 1322.96,
+  "segments": [
+    {
+      "start": 2.73,
+      "end": 6.73,
+      "text": "मैं क्या जी गूड मौर्निंग गूड मौर्निंग क्या हाल मेरे दोर्स्तों क्या हाल"
+    },
+    {
+      "start": 6.73,
+      "end": 11.73,
+      "text": "कल रात को अगर तुमने ये गेम मिस कर दी शोचते हुए कि यार आर्स्मेल डिफेंसिव टीम है"
+    },
+    {
+      "start": 11.73,
+      "end": 13.73,
+      "text": "अपने वॉरिंग गेम होगी खुजिस खराम बाल खुजिस है"
+    },
+    {
+      "start": 13.73,
+      "end": 15.73,
+      "text": "कुछ नहीं होने बाला"
+    },
+    {
+      "start": 15.73,
+      "end": 25.73,
+      "text": "वैल पाज मिनिट इंटर दे गेम वे तू निल अप"
+    },
+    {
+      "start": 25.73,
+      "end": 27.73,
+      "text": "हम कूता बनाते हैं"
+    },
+    {
+      "start": 27.73,
+      "end": 29.73,
+      "text": "किले निमभापे हो माय गाड"
+    },
+    {
+      "start": 29.73,
+      "end": 31.73,
+      "text": "वो लगका कल ऐसी प्राइम पे पड़ने किस को इंप्रेस करने"
+    },
+    {
+      "start": 31.73,
+      "end": 34.73,
+      "text": "पपानी किसको इंप्रेस करने भाई तेरी बन्दी और लिए बन चुकी हैं"
+    },
+    {
+      "start": 34.73,
+      "end": 36.73,
+      "text": "तू जो और कुछ इंप्रेस करने के नहीं हैं भाई ओर था हैं"
+    },
+    {
+      "start": 36.73,
+      "end": 39.73,
+      "text": "अगर मैं गूगल पर सर्ज करूँ किलियन इंबापे"
+    },
+    {
+      "start": 39.73,
+      "end": 42.73,
+      "text": "तो अपार्ट फोम इस ब्यूट्फुल स्किन कलर मेरे दोस्तों"
+    },
+    {
+      "start": 42.73,
+      "end": 46.09,
+      "text": "उसकी इसकिल्स नहीं, उसके गोल नहीं, उसका पेस आता है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcripts should be in English for this task."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 46.09,
+      "end": 48.73,
+      "text": "वूइस्पी आफ किले नबापे उसका पेस है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases or context. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 48.73,
+      "end": 52.73,
+      "text": "हाउ ही अब्यूस्दिज़ और अब्लिटरेट स उपरेंस उसके रू पेस से",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases or context. Unreadable to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 52.73,
+      "end": 56.73,
+      "text": "जब उपने तीसरे पैर से मोटर बाईक लेके चल चहिया चहिया करता लाणदो",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains unclear phrases like 'तीसरे पैर' (third leg?) and 'लाणदो' (unfamiliar term). No context for 'चहिया' (chahiya?) or 'मोटर बाईक' (motor bike)."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 55.73,
+      "end": 57.73,
+      "text": "तुम प्रवाइद प्राइद करता लाणडू",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi/Urdu script, not English. Contains no English words. Unreadable for English speaker."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 56.73,
+      "end": 58.73,
+      "text": "कोई उसके पड़ू",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 57.73,
+      "end": 59.73,
+      "text": "कौई उसे पकर नहीं पाता",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Non-English text detected; no context for meaning. Not a valid transcript for English speech quality review."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 59.73,
+      "end": 61.73,
+      "text": "और कल उसका विक्तिम एजरी कौन्जा था",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Contains non-English characters and no English words. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 61.73,
+      "end": 63.73,
+      "text": "मैंने कल एक फौटबॉल की मृत्यू देखी है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Non-English text detected. No English speech transcript provided."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 63.73,
+      "end": 65.73,
+      "text": "मैंने कल एक फौटबॉलर का असासिनेशन होता हो देखा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcripts should be in English for this task."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 65.73,
+      "end": 67.73,
+      "text": "मजाग देखा नहीं कर रहा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 67.73,
+      "end": 69.73,
+      "text": "प्रवाइद प्राइद करता लाणडू ये जेन्रेशनल शेम है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains no meaningful English text for readability/coherence evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 68.73,
+      "end": 72.73,
+      "text": "जेनरेशनल शेम है, जेनरेशनल नाइटमेर है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 72.73,
+      "end": 75.73,
+      "text": "कि वो जिन्दकी बर तक याद रखेगा कि वो कृते की तरह"
+    },
+    {
+      "start": 75.73,
+      "end": 80.73,
+      "text": "ओ माय गौड उधेडा गय था उसकी बोटी उधेडी गय थी भाई इंबापे"
+    },
+    {
+      "start": 80.73,
+      "end": 84.73,
+      "text": "उसका ड्रॉप उसके रॉन्ज फिसिकली रुनाल्डो चॉप्स"
+    },
+    {
+      "start": 85.73,
+      "end": 89.73,
+      "text": "जो ड्रॉप जो इंबापे बच्पन में रुनाल्डो के पूर्षल आगा अगर नुंणी खडी कर था對不對"
+    },
+    {
+      "start": 89.73,
+      "end": 90.73,
+      "text": "कल � I saw that in Bape"
+    },
+    {
+      "start": 90.73,
+      "end": 98.73,
+      "text": "कल मैं ने, I know, I know ये ऐसा हैं बापे हैं जो बार्सा पर हाई टिक माच चोखा आ जो मैंद चेटीड पे हाई टिक माच चोखा"
+    },
+    {
+      "start": 98.73,
+      "end": 101.23,
+      "text": "पई बापे लगा कि वो इा बापे है"
+    },
+    {
+      "start": 101.23,
+      "end": 104.11,
+      "text": "कि उसके नाम ने बाप आता है मेरग टोस्तों"
+    },
+    {
+      "start": 104.31,
+      "end": 107.53,
+      "text": "माबाप ने तो उस नाम सुछ FIFA नाम नाम नागे लांड़ो"
+    },
+    {
+      "start": 107.53,
+      "end": 108.97,
+      "text": "तो कल और मैंने ऐसा ऐसा ऐसा एम बापे देखा"
+    },
+    {
+      "start": 108.97,
+      "end": 111.51,
+      "text": "मैं आज्साथे एक सुछार गा प्राइम किर एं एम बापे"
+    },
+    {
+      "start": 111.51,
+      "end": 113.51,
+      "text": "और इसने से साथ करने चाता था।"
+    },
+    {
+      "start": 113.51,
+      "end": 116.51,
+      "text": "I know यह हमने गेम कैसे खोला है आर्सनिर को"
+    },
+    {
+      "start": 116.51,
+      "end": 119.51,
+      "text": "And Arteta ने जो गेम से पहले और गेम के बाद बोला"
+    },
+    {
+      "start": 119.51,
+      "end": 124.51,
+      "text": "कि यूँवाट वी आप सो खुट्रिबूटट तो देर प्ले हम अच्छे नहीं थे वग्रा वग्रा"
+    },
+    {
+      "start": 124.51,
+      "end": 126.51,
+      "text": "But he was not being too over critical"
+    },
+    {
+      "start": 126.51,
+      "end": 128.51,
+      "text": "बिल मैं सुबसे पहले मतलब बिफोर बिफोर मैं आपको एक चीज़ बदाओ तिक्या",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi with garbled English words. Contains no clear meaning or structure."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 129.51,
+      "end": 131.51,
+      "text": "फूडबाल ना आजकल मौड़ेन फूडबाल बहुत बहुत अब होगा हैं",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with multiple errors: 'फूडबाल' (should be 'फुटबॉल'), 'मौड़ेन' (incorrect), 'होगा हैं' (grammatically wrong). No English text present."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 131.51,
+      "end": 133.51,
+      "text": "बिलकोई बैंचोद स्टाइलिस्टिक",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 133.51,
+      "end": 135.51,
+      "text": "हर किसो को अपना गेम प्रान आइंटिडूस करना है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains no meaningful English text for readability/coherence evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 135.51,
+      "end": 137.51,
+      "text": "हर कोई अपने बारे में सोचता है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 137.51,
+      "end": 139.51,
+      "text": "अपने के बारे में जादा लिए सोचते",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 139.51,
+      "end": 144.51,
+      "text": "हाँ आप पूडबाल लाग से लिए रिस्पेक्ट अगर तुम र्याल मडिड को फेस करते हूँ",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi with no English words. Contains non-standard Hindi spellings and unclear phrases. No context for 'पूडबाल', 'र्याल मडिड', 'फेस'."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 144.51,
+      "end": 148.51,
+      "text": "आइ नहीं तुम प्रेमेली के चाम्पयन्स हो तुम उनकी बेस्ट डिफेंसिप टीम हो बिल्कुल",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": true,
+        "reason": "Text is in Hindi script, not English. Contains no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 148.51,
+      "end": 150.51,
+      "text": "पर यूर फेसिंग अगेन्स प्राइम द्यूमान्डि",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Devanagari script with no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 150.51,
+      "end": 153.51,
+      "text": "जो सेकिट बेस्ट विंगरव वॉल्ड फूडबाल का रहिता हूँ",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English text for readability/coherence evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 152.51,
+      "end": 156.51,
+      "text": "वोल्ड फूडबाल का राइट तो हूँ। आगर तुम फूडबाल देखते हूँ और आप लमीन येमाल के बाद रहे हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi with English loanwords; non-native English speaker's attempt at English. Contains errors like 'लमीन' (should be 'lame'?), 'येमाल' (should be 'email'?)"
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 156.51,
+      "end": 158.51,
+      "text": "जो विंगर वॉर्ड में बेस्ट वो दियो मांडे नहीं"
+    },
+    {
+      "start": 158.51,
+      "end": 160.51,
+      "text": "तो I am sorry मेरे तुस्तू"
+    },
+    {
+      "start": 160.51,
+      "end": 162.51,
+      "text": "It's not Michael Odizets यान दियो मांडे"
+    },
+    {
+      "start": 162.51,
+      "end": 164.51,
+      "text": "Do you see what he is doing? तुम पागल हो"
+    },
+    {
+      "start": 164.51,
+      "end": 166.51,
+      "text": "The amount of touches चोटे-चोटे-चोटे-चोटे"
+    },
+    {
+      "start": 166.51,
+      "end": 170.51,
+      "text": "दाने दे देके-देके जो खाब खाने को परता है लाउंडो"
+    },
+    {
+      "start": 170.51,
+      "end": 171.51,
+      "text": "तुम पागल हो"
+    },
+    {
+      "start": 171.51,
+      "end": 173.51,
+      "text": "We are seeing a peak दियो मांडे"
+    },
+    {
+      "start": 173.51,
+      "end": 174.51,
+      "text": "कल वीनी नहीं था"
+    },
+    {
+      "start": 174.51,
+      "end": 176.51,
+      "text": "I know यह में टॉक टॉकिंट पॉन्ट है कि अब वीनी के भी न"
+    },
+    {
+      "start": 176.51,
+      "end": 179.51,
+      "text": "हमारी केमिस्ट्री, हमारे हाईड्रोजन, आउक्सिजन से मिल जाते हैं"
+    },
+    {
+      "start": 179.51,
+      "end": 180.51,
+      "text": "और हमारी टीम खतरना खेल थी"
+    },
+    {
+      "start": 180.51,
+      "end": 182.51,
+      "text": "I know, I know, हम आइंगे भी वीनी पे हैं"
+    },
+    {
+      "start": 182.51,
+      "end": 183.51,
+      "text": "I know, hold on"
+    },
+    {
+      "start": 184.51,
+      "end": 185.51,
+      "text": "दियो मांडे"
+    },
+    {
+      "start": 185.51,
+      "end": 187.51,
+      "text": "Do you see दियो मांडे at 20?"
+    },
+    {
+      "start": 187.51,
+      "end": 189.51,
+      "text": "अभी दो महिन, एक महिने पहले 20 का हो, 20 का हो सादा"
+    },
+    {
+      "start": 189.51,
+      "end": 191.51,
+      "text": "Do you see him tearing down the left flank?"
+    },
+    {
+      "start": 191.51,
+      "end": 196.51,
+      "text": "जहाँ तिम्बर को, तिम्बर एक वरा तो बेस्ट स्ट्रोंग राइट बैक साप जिरोपिन फुडबाल में"
+    },
+    {
+      "start": 196.51,
+      "end": 197.51,
+      "text": "He did not care"
+    },
+    {
+      "start": 197.51,
+      "end": 198.51,
+      "text": "दियो मांडे को फरक पढने लिए"
+    },
+    {
+      "start": 198.51,
+      "end": 200.51,
+      "text": "अराम से देख देख पासज डर रहे हैं बापे को"
+    },
+    {
+      "start": 200.51,
+      "end": 202.51,
+      "text": "कौम्मिनेशन दिरोगा खतर नाक है"
+    },
+    {
+      "start": 202.51,
+      "end": 207.51,
+      "text": "The amount of, the time of reason the ball is beautiful, selfless, smart, high IQ player"
+    },
+    {
+      "start": 207.51,
+      "end": 209.51,
+      "text": "Do you see him, लांडू?"
+    },
+    {
+      "start": 209.51,
+      "end": 212.51,
+      "text": "Do you see कि इतना टालेंट अगर मडर्ड कारी कर रहे है"
+    },
+    {
+      "start": 212.51,
+      "end": 215.51,
+      "text": "बेलिंगम, जेनरल, बेलिंगम, the best player in England"
+    },
+    {
+      "start": 215.51,
+      "end": 218.51,
+      "text": "You know, हालिकेन के बाज यो उसके अलाउस है जो भी"
+    },
+    {
+      "start": 218.51,
+      "end": 219.51,
+      "text": "I respect Haillikene a lot"
+    },
+    {
+      "start": 219.51,
+      "end": 223.51,
+      "text": "The best player in England, when you seem terrorizing, जब तुम ऐसे monsters देखते हूं"
+    },
+    {
+      "start": 223.51,
+      "end": 226.51,
+      "text": "जो आर्सलेल ने हाई लाइन अपलाई कर रही थी"
+    },
+    {
+      "start": 226.51,
+      "end": 229.51,
+      "text": "जो बिल्कुल कुताई कि तरा अपने center backs, अपने full backs"
+    },
+    {
+      "start": 229.51,
+      "end": 231.51,
+      "text": "सब जोक दिये थे उस आग में"
+    },
+    {
+      "start": 232.51,
+      "end": 235.51,
+      "text": "वाल्वेर्दो को दो लंबी किक लगी, दो लंबी किक"
+    },
+    {
+      "start": 235.51,
+      "end": 236.51,
+      "text": "To open Arsenal up"
+    },
+    {
+      "start": 236.51,
+      "end": 239.51,
+      "text": "Two long balls by Valverde, जो में भी intentional भी नहो"
+    },
+    {
+      "start": 239.51,
+      "end": 242.51,
+      "text": "एक बारी कामाविंगा made a smart ass move"
+    },
+    {
+      "start": 242.51,
+      "end": 244.51,
+      "text": "स्माप बिट से ऐसी कामाविंगा order करी में रहो"
+    },
+    {
+      "start": 244.51,
+      "end": 247.51,
+      "text": "सो एक-एक ब्लेड आप ग्रास, एमिनेट से कबर कर रहा"
+    },
+    {
+      "start": 248.51,
+      "end": 251.51,
+      "text": "एसा खेला कामाविंगा, इस गेम से पहले"
+    },
+    {
+      "start": 251.51,
+      "end": 253.51,
+      "text": "I was doubtful कि बर्नाडो क्योंकि लिए खेल रहा है"
+    },
+    {
+      "start": 253.51,
+      "end": 255.51,
+      "text": "क्योंकि हमें control चीए है, we want to dominate"
+    },
+    {
+      "start": 255.51,
+      "end": 258.51,
+      "text": "Opponents, और Arsenal एक ऐसी team हैं जो try करेगी"
+    },
+    {
+      "start": 258.51,
+      "end": 262.51,
+      "text": "With Lewis Kelly and Rize, और हमने टू पिवर्त नहीं"
+    },
+    {
+      "start": 262.51,
+      "end": 263.51,
+      "text": "हमने टू परवर्त से खेला रहे खेते हैं"
+    },
+    {
+      "start": 263.51,
+      "end": 265.51,
+      "text": "With Kamavinga and Chua Mele"
+    },
+    {
+      "start": 265.51,
+      "end": 268.51,
+      "text": "I take my words back लाउन्डो, I take my words back"
+    },
+    {
+      "start": 268.51,
+      "end": 270.47,
+      "text": "जो कामाविंगाने कलーー movement कर आह"
+    },
+    {
+      "start": 270.47,
+      "end": 272.47,
+      "text": "I can proudly say कि Mourinho has revived him"
+    },
+    {
+      "start": 272.47,
+      "end": 274.47,
+      "text": "Mourinho has revived Kamavinga लाउन्डो"
+    },
+    {
+      "start": 274.47,
+      "end": 277.47,
+      "text": "जो उसने कल movement कर आह to break off Lewis Kelly"
+    },
+    {
+      "start": 277.47,
+      "end": 280.47,
+      "text": "या फोई Declan Rize and deal with Bruno Guimarães later on"
+    },
+    {
+      "start": 280.47,
+      "end": 285.47,
+      "text": "Wow, Wow बै औ circumstantially किद नहीं कर लाउन्डो"
+    },
+    {
+      "start": 285.47,
+      "end": 287.11,
+      "text": "मेरे तू मुमूदं शूद हिंड़े निकल रहे।"
+    },
+    {
+      "start": 287.11,
+      "end": 290.47,
+      "text": "आप प्रिस निये, पतनी कौन से वर्ड होते है, माखी आख"
+    },
+    {
+      "start": 290.47,
+      "end": 294.15,
+      "text": "इट टुक वाल्वेर ते दो लंबी बाज तो अपन आर्सनॉप डिस्रिस्पेटफुल"
+    },
+    {
+      "start": 294.15,
+      "end": 296.39,
+      "text": "यू काट डिस्रिस्पेट रियाल मड़िड लिए लिए लिए थाट"
+    },
+    {
+      "start": 296.39,
+      "end": 301.59,
+      "text": "तुम्मारा गेम प्लान जो भी हो मौडिन फुडबॉल में यू हाँ तू अडाप्ट खीप वन इस्ट्रा मैं पीचे"
+    },
+    {
+      "start": 301.59,
+      "end": 305.83,
+      "text": "एडाप्ट तू इमबापे यू काट लिए इमबापे औंड एजरी कौन्जा"
+    },
+    {
+      "start": 306.8,
+      "end": 310.94,
+      "text": "बा खोने? भाई होगा बढ़िया प्लेर और आइन नहीं पर मुरिणी ने गेम के वाई बहुत था"
+    },
+    {
+      "start": 310.94,
+      "end": 317.08,
+      "text": "कि एजरी कून्सा इस्वा वेरी गुट गई्र लेर इस्पेजि आप इस्पेजि यारा आथा अम्भापे अपना पूर्ट।"
+    },
+    {
+      "start": 317.08,
+      "end": 319.08,
+      "text": "It is on, it is credit to Mbappé"
+    },
+    {
+      "start": 319.08,
+      "end": 320.08,
+      "text": "I know"
+    },
+    {
+      "start": 320.08,
+      "end": 321.08,
+      "text": "But come on"
+    },
+    {
+      "start": 321.08,
+      "end": 323.08,
+      "text": "You are facing the best in the business"
+    },
+    {
+      "start": 323.08,
+      "end": 325.08,
+      "text": "तुम पचास वीटर अपना गोल से उपर खेल रहो"
+    },
+    {
+      "start": 325.08,
+      "end": 328.08,
+      "text": "इतने इस सा इतना बेव कोफ्रिस तो बार सर नहीं लेती हैं"
+    },
+    {
+      "start": 328.08,
+      "end": 329.08,
+      "text": "उनकी मिलाइन अर्गनाइज होती हैं"
+    },
+    {
+      "start": 329.08,
+      "end": 331.08,
+      "text": "उनकी बाक फर अर्गनाइज होती हैं"
+    },
+    {
+      "start": 331.08,
+      "end": 332.08,
+      "text": "मिट्फिल्ड पास होती हैं"
+    },
+    {
+      "start": 332.08,
+      "end": 334.08,
+      "text": "तुमारे मिट्फिल्ड दूर है, बैक न पर सब चड़े पड़े"
+    },
+    {
+      "start": 334.08,
+      "end": 335.08,
+      "text": "मजाद सोड़ना हैं वाई"
+    },
+    {
+      "start": 335.08,
+      "end": 337.08,
+      "text": "अगर यह सेम दिफेंडिंग मैंचस्टी उनाइट करती हैं"
+    },
+    {
+      "start": 337.08,
+      "end": 338.08,
+      "text": "तो हर कोई गालिये देता बिल्कुल"
+    },
+    {
+      "start": 338.08,
+      "end": 341.08,
+      "text": "हर कोई लिजांदरो को, मैंग्वायर को, लेनी पैंदी लंजोरो को"
+    },
+    {
+      "start": 341.08,
+      "end": 343.08,
+      "text": "हर को इनको क्रिटिसाइस करता"
+    },
+    {
+      "start": 343.08,
+      "end": 345.08,
+      "text": "बड विलिट्स आर्सिल, आहा, कोई नहीं होता है"
+    },
+    {
+      "start": 345.08,
+      "end": 347.08,
+      "text": "लक्की, पांच मिन्ड दो गोल मार दिये"
+    },
+    {
+      "start": 347.08,
+      "end": 349.08,
+      "text": "इस दिसन हापड़, आटे रा सेड आफर दे गेम"
+    },
+    {
+      "start": 349.08,
+      "end": 351.08,
+      "text": "कि इस तुमारे लिए शुर्कंस्टान्स एवर"
+    },
+    {
+      "start": 364.08,
+      "end": 366.08,
+      "text": "यहाँ पे यहाँ कूत्ता बढ़ा है फुरसे एजरी कौन्जः का लोग।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains unclear terms like 'कूत्ता' (dog?) and 'एजरी कौन्जः' (unclear). No context for 'लोग' (people)."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 366.08,
+      "end": 369.08,
+      "text": "एजरी कौन्जः को नहीं पेस अभूस करें और मिन्तिली अभूस भी किया गया है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 369.08,
+      "end": 372.08,
+      "text": "आप आप तो अंदर्स्टान देप्ट आप देगें।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no meaningful English words. Contains repeated 'आप' and unclear phrase 'अंदर्स्टान देप्ट'."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 372.08,
+      "end": 375.08,
+      "text": "यहाँ पेस अभूस करें।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 377.08,
+      "end": 379.08,
+      "text": "I am so impressed by all the players but",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 95,
+        "coherence": 90,
+        "suspicious": false,
+        "reason": "Incomplete sentence ends abruptly with 'but' - common in speech but not ideal for formal transcript."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 379.08,
+      "end": 381.08,
+      "text": "more impressed I am with Mourinho",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 95,
+        "coherence": 90,
+        "suspicious": false,
+        "reason": "Short, clear phrase with no grammatical errors. No repetition or corruption."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 381.08,
+      "end": 382.08,
+      "text": "अप पाता है, आइ नो, आइ नो",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with unclear meaning and no context. Not English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 382.08,
+      "end": 385.08,
+      "text": "हर कोई ट्रोल करेंगा, इस भाई, तुम सारे एक गेम जीद गये"
+    },
+    {
+      "start": 385.08,
+      "end": 387.08,
+      "text": "और तुम आपकोर्स चामपस्डी के टॉप पे हो फुर शौर"
+    },
+    {
+      "start": 387.08,
+      "end": 389.08,
+      "text": "बड लालिगा में 8 पॉंट पीछो बारसा के"
+    },
+    {
+      "start": 389.08,
+      "end": 391.08,
+      "text": "तुमारी औकात क्या लालिगा में?"
+    },
+    {
+      "start": 391.08,
+      "end": 393.08,
+      "text": "अभी जाना तो घर पे यह ओसा सुना पे"
+    },
+    {
+      "start": 393.08,
+      "end": 395.08,
+      "text": "तुम आट पॉंट पीछो, क्या हुँ?"
+    },
+    {
+      "start": 395.08,
+      "end": 397.08,
+      "text": "क्या उखार लोगा? एक गृप स्चेज गेमी तो है"
+    },
+    {
+      "start": 397.08,
+      "end": 399.08,
+      "text": "क्या दिकाता है? चामपस्डी फाणिल थोड़ना है?"
+    },
+    {
+      "start": 399.08,
+      "end": 401.08,
+      "text": "आइ नो लांडो, और आप तुम"
+    },
+    {
+      "start": 401.08,
+      "end": 403.08,
+      "text": "मूरिन्यो आपके गेम आखे"
+    },
+    {
+      "start": 403.08,
+      "end": 405.08,
+      "text": "एक जेनरेशनल बाते बोलता"
+    },
+    {
+      "start": 405.08,
+      "end": 407.08,
+      "text": "मेरी खाल से, वाल्विर्द्या, चौआमिनी जो भी हूं"
+    },
+    {
+      "start": 407.08,
+      "end": 409.08,
+      "text": "And I have to correct that"
+    },
+    {
+      "start": 409.08,
+      "end": 411.08,
+      "text": "And in top of that, I have to win trophies with this club"
+    },
+    {
+      "start": 411.08,
+      "end": 413.08,
+      "text": "तो, And I am working at this club"
+    },
+    {
+      "start": 413.08,
+      "end": 415.08,
+      "text": "for a long time"
+    },
+    {
+      "start": 415.08,
+      "end": 417.08,
+      "text": "कि मैं इस फूचर के ले काम कर रहूं"
+    },
+    {
+      "start": 417.08,
+      "end": 419.08,
+      "text": "इस club के फूचर के ले काम कर रहूं"
+    },
+    {
+      "start": 419.08,
+      "end": 421.08,
+      "text": "And तुम इस बात को मानो या नह मानो"
+    },
+    {
+      "start": 421.08,
+      "end": 423.08,
+      "text": "हम कितना ही हार जाएं, हम बिल्बाओ से ड्राओ कर लें"
+    },
+    {
+      "start": 423.08,
+      "end": 425.08,
+      "text": "आलावे से, चाहिए मूरिनियों के सब्सिटूशन्स गलत हों"
+    },
+    {
+      "start": 425.08,
+      "end": 427.08,
+      "text": "उसका SP को ट्रीट करना खड़ाब है, जो भी"
+    },
+    {
+      "start": 427.08,
+      "end": 429.08,
+      "text": "I can agree all of that"
+    },
+    {
+      "start": 429.08,
+      "end": 431.08,
+      "text": "नहीं कुट गालिया देता हूं, पर शौर"
+    },
+    {
+      "start": 431.08,
+      "end": 433.08,
+      "text": "But, you can't tell me"
+    },
+    {
+      "start": 433.08,
+      "end": 435.08,
+      "text": "कि एक नहीं कोछ बेटर तो"
+    },
+    {
+      "start": 436.08,
+      "end": 438.08,
+      "text": "ये पिरियाट पर र्याल मड्रिड देन जो जो से मूरिनियों"
+    },
+    {
+      "start": 438.08,
+      "end": 440.08,
+      "text": "एक नहीं कोछ के लिए आप आप तो"
+    },
+    {
+      "start": 440.08,
+      "end": 442.08,
+      "text": "इतना खतर नाक द्रेसिंग रूम विए यंग इगोज"
+    },
+    {
+      "start": 442.08,
+      "end": 444.08,
+      "text": "हाई कष्टोस्टून फूटबाल प्लेयर्ज रूंडो"
+    },
+    {
+      "start": 444.08,
+      "end": 446.08,
+      "text": "लिए जो से मूरिनियों"
+    },
+    {
+      "start": 446.08,
+      "end": 448.08,
+      "text": "It is a perfect manager"
+    },
+    {
+      "start": 448.08,
+      "end": 449.08,
+      "text": "even though"
+    },
+    {
+      "start": 449.08,
+      "end": 451.08,
+      "text": "अगर इम ट्रोफी लेस चलेगा जो"
+    },
+    {
+      "start": 451.08,
+      "end": 453.08,
+      "text": "I know, I know बहुत जादा हर्ट करेगा"
+    },
+    {
+      "start": 453.08,
+      "end": 455.08,
+      "text": "But still I will stand by it"
+    },
+    {
+      "start": 455.08,
+      "end": 457.08,
+      "text": "कि मूरिनियों वास राइट अपवाइन्ट्मिन्ट"
+    },
+    {
+      "start": 457.08,
+      "end": 459.08,
+      "text": "He was, he was लूंडो"
+    },
+    {
+      "start": 459.08,
+      "end": 461.08,
+      "text": "And I am just happy, I am just happy"
+    },
+    {
+      "start": 461.08,
+      "end": 462.08,
+      "text": "he is the coach"
+    },
+    {
+      "start": 462.08,
+      "end": 463.08,
+      "text": "Well, main chees jo"
+    },
+    {
+      "start": 463.08,
+      "end": 464.08,
+      "text": "मूरिनियों न गेम के आप बोले कि"
+    },
+    {
+      "start": 464.08,
+      "end": 465.08,
+      "text": "I am sorry to Vinicius Junior"
+    },
+    {
+      "start": 466.08,
+      "end": 468.08,
+      "text": "कि विनिश्यस जुनियर को मैं नहीं खलाया नहीं"
+    },
+    {
+      "start": 468.08,
+      "end": 470.08,
+      "text": "And now the entire Madhud fanbase is talking"
+    },
+    {
+      "start": 470.08,
+      "end": 472.08,
+      "text": "भाई वीनि के बिना हमारी जो चाहंडी चवकती हैं लूंडो"
+    },
+    {
+      "start": 472.08,
+      "end": 474.08,
+      "text": "जो हम फुटबाल खेलते हैं"
+    },
+    {
+      "start": 474.08,
+      "end": 476.08,
+      "text": "जो हमारे वायर स्तार बिडते हैं"
+    },
+    {
+      "start": 476.08,
+      "end": 478.08,
+      "text": "Well, I think लूंडो आट दिस पूँट बहुत क्लियर हैं"
+    },
+    {
+      "start": 479.08,
+      "end": 480.08,
+      "text": "बहुत जादा क्लियर हैं"
+    },
+    {
+      "start": 480.08,
+      "end": 482.08,
+      "text": "फ़णी बात यह थे कि विनि के बिना"
+    },
+    {
+      "start": 482.08,
+      "end": 483.08,
+      "text": "हमारी जो चाहंडी चवकती हैं लूंडो"
+    },
+    {
+      "start": 483.08,
+      "end": 484.08,
+      "text": "जो हम फुटबाल खेलते हैं"
+    },
+    {
+      "start": 484.08,
+      "end": 486.08,
+      "text": "जो हमारे वायर स्तार बिडते हैं"
+    },
+    {
+      "start": 486.08,
+      "end": 489.08,
+      "text": "Well, I think लूंडो आट दिस पूँट बहुत क्लियर हैं"
+    },
+    {
+      "start": 489.08,
+      "end": 490.08,
+      "text": "बहुत जादा क्लियर हैं"
+    },
+    {
+      "start": 491.08,
+      "end": 493.08,
+      "text": "फ़ेरी आंड़ ने गेम के वहाँ बोला कि"
+    },
+    {
+      "start": 493.08,
+      "end": 496.08,
+      "text": "विनिश्यस जुनियर नहीं खातर नाक है"
+    },
+    {
+      "start": 496.08,
+      "end": 498.08,
+      "text": "कि विनिश्यस जुनियर नहीं खातर नाक है"
+    },
+    {
+      "start": 498.08,
+      "end": 500.08,
+      "text": "हमारी प्रेसिंग, हमारी टामिंग उफ़ीजिन वाल"
+    },
+    {
+      "start": 500.08,
+      "end": 503.08,
+      "text": "हम जैसे अपने थाफ में बाल रख पाते हैं"
+    },
+    {
+      "start": 504.08,
+      "end": 505.08,
+      "text": "वो खातर नाक हैं"
+    },
+    {
+      "start": 505.08,
+      "end": 507.08,
+      "text": "और क्लिनिकालिटी तो अलग लेवल पी हैं"
+    },
+    {
+      "start": 507.08,
+      "end": 510.08,
+      "text": "और इस स्टाटिस्टिकले भी इस सीजन पूरूवन हो लॉनडो"
+    },
+    {
+      "start": 510.08,
+      "end": 513.08,
+      "text": "विनिश्यस की आउनेस्टी है कि उसने खुद अग्री करा"
+    },
+    {
+      "start": 513.08,
+      "end": 516.08,
+      "text": "कि मैं वॉल्ड कप के बाद अच्छीता रिकावर नहीं कर पाया"
+    },
+    {
+      "start": 516.08,
+      "end": 518.08,
+      "text": "मैं अपनी फिजिकालिटी पे काम नहीं करा"
+    },
+    {
+      "start": 518.08,
+      "end": 520.08,
+      "text": "और उसका उसको भी तक भूगतना पर रहा है जनुमली"
+    },
+    {
+      "start": 520.08,
+      "end": 523.08,
+      "text": "और वो आर्समेल वाले रूमर्स उसके दिमाग में आगए थी नियागए थे"
+    },
+    {
+      "start": 523.08,
+      "end": 525.08,
+      "text": "वेल दियोमान्डे तुक आल अपपर्चुनिटी वो दात"
+    },
+    {
+      "start": 525.08,
+      "end": 526.24,
+      "text": "अप्रजिनीटी कर रहा है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 526.24,
+      "end": 528.38,
+      "text": "विन्डर्ट् फाँबेर्स कर रहे हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 528.38,
+      "end": 530.9,
+      "text": "और हम नम्हाना कर रहे है, विन्डर्त् वेलाए जीतना हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains no meaningful English text for readability/coherence evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 530.9,
+      "end": 532.7,
+      "text": "आपको अच्छाल से इस्ती रहे हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 532.7,
+      "end": 535.18,
+      "text": "हमें इंडिविजर् प्लेर को लिए ताइम ही नहीं है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 535.18,
+      "end": 537.18,
+      "text": "वो अमबापे भी नहीं कोई भी है आप इस पड़ाइ।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no clear meaning. Contains non-English characters and lacks context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 537.18,
+      "end": 540.18,
+      "text": "जुवाव देन अमेजिव फर्द खलब बड़ा कर जो रिजर्ट ला रहा है वो ला रहा है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Contains no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 540.18,
+      "end": 541.98,
+      "text": "अदिक वैंच्यिमवीन क्या पासाँपा…",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": true,
+        "reason": "Text is entirely non-English, contains no meaningful words. Likely corrupted or mislabeled."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 541.98,
+      "end": 543.08,
+      "text": "वमें तुम्हार।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 543.08,
+      "end": 544.38,
+      "text": "वमें तुम्हार।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 544.38,
+      "end": 545.28,
+      "text": "वह वालने के लगा से हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 70,
+        "suspicious": false,
+        "reasons": [
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted and unclear."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 545.28,
+      "end": 546.08,
+      "text": "बै नहीं इस्सरोफ करता।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 546.08,
+      "end": 546.88,
+      "text": "बेमान्टे इस्सरोफ करते थगा।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 546.88,
+      "end": 548.88,
+      "text": "on the left flank only by the way",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 100,
+        "coherence": 100,
+        "suspicious": false,
+        "reason": "Short, clear phrase with no ambiguity or missing context."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 548.88,
+      "end": 550.88,
+      "text": "बहुत हो गय कि रोदरीको को राइट प्लांग पे खिलाते थे",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Contains non-English characters and no English words. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 551.08,
+      "end": 553.08,
+      "text": "और वो चुपचाप खेलता था, वो भी वैसे लेख फिंगर बढ़िया था।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcripts should be in English for this task."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 553.08,
+      "end": 555.08,
+      "text": "बड़ कोई नहीं भाई, तब भी नहीं पर्फॉम करता था उस टाम पे लौंडू.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with unclear terms like 'बड़ कोई नहीं', 'पर्फॉम', 'लौंडू' - no English context for evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 556.08,
+      "end": 558.08,
+      "text": "अप वीनी प्रवाम नहीं कर रहा दियोमान्डे इस बटर"
+    },
+    {
+      "start": 558.08,
+      "end": 560.08,
+      "text": "मेरे टॉकरिसी रूल्स यह आज टू प्ले"
+    },
+    {
+      "start": 560.08,
+      "end": 562.08,
+      "text": "सिमपसी बाचे था और इंट गौट रिसॉर्ट्स आम रिली हाप्पी"
+    },
+    {
+      "start": 562.08,
+      "end": 565.08,
+      "text": "यह दो बर्नादू नहीं था आई थोट कि हम पिलेंगे"
+    },
+    {
+      "start": 565.08,
+      "end": 567.08,
+      "text": "पिलेंगे जो भी कहते हूँ पर तोड़ासा और लाउंडो"
+    },
+    {
+      "start": 567.08,
+      "end": 569.08,
+      "text": "तोड़ासा और लाउंडो"
+    },
+    {
+      "start": 569.08,
+      "end": 571.08,
+      "text": "लाउंडो, वेट, क्या है आर्सनल भाई?"
+    },
+    {
+      "start": 571.08,
+      "end": 573.08,
+      "text": "उनकी बैक लाइन यह थी जहाँ पे हिन काप"
+    },
+    {
+      "start": 573.08,
+      "end": 575.08,
+      "text": "यह जो एक दिसपॉइन्टमेंट था"
+    },
+    {
+      "start": 575.08,
+      "end": 577.08,
+      "text": "एकूडा फूडबॉलर था"
+    },
+    {
+      "start": 577.08,
+      "end": 579.08,
+      "text": "एजरी कौन्ज़ा बिचारे को"
+    },
+    {
+      "start": 579.08,
+      "end": 581.08,
+      "text": "हाफ टाम पे सब करना पढ़ा, उसको हास्पटल बिजना पढ़ा"
+    },
+    {
+      "start": 581.08,
+      "end": 583.08,
+      "text": "पर तो फूडबॉलर था"
+    },
+    {
+      "start": 583.08,
+      "end": 585.08,
+      "text": "अगर सलीबा इस टीम में नहीं है"
+    },
+    {
+      "start": 585.08,
+      "end": 587.08,
+      "text": "अगर सलीबा इस टीम में नहीं है, जमीन आसमान का फर्क"
+    },
+    {
+      "start": 587.08,
+      "end": 589.08,
+      "text": "भाई वो इंडिबिजली जसे"
+    },
+    {
+      "start": 589.08,
+      "end": 591.08,
+      "text": "अब विजाइस से एमबापे से डिल करता आ रहा था"
+    },
+    {
+      "start": 591.08,
+      "end": 593.08,
+      "text": "लास तू लास चामप पे सिजन में"
+    },
+    {
+      "start": 593.08,
+      "end": 595.08,
+      "text": "जब आर्क्सुन ने हराया था हमें बरने बॉप, एंबेर"
+    },
+    {
+      "start": 595.08,
+      "end": 597.08,
+      "text": "सलीबा पे साइप लोगा पर दिफ्रेंस"
+    },
+    {
+      "start": 597.08,
+      "end": 599.08,
+      "text": "एजरी कौन्जा कोन है भाई"
+    },
+    {
+      "start": 599.08,
+      "end": 601.08,
+      "text": "तोम इसके हो तो एक ऐसे चौर से थो"
+    },
+    {
+      "start": 601.08,
+      "end": 604.5,
+      "text": "तो तो तो तो कोई भी हो यातो तुमारा प्लान ऐसा और तुमारे प्लेयर्स ऐसा को कि तुम करो",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": true,
+        "reason": "Text is entirely in Hindi script with no English words. Contains repetitive 'तो' and unclear phrases. No coherent meaning."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 604.62,
+      "end": 606.78,
+      "text": "हर कोई हान्जिव क्षिक नहीं हूथा रा टेटा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English text for readability/coherence evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 614.08,
+      "end": 615.08,
+      "text": "अंजिप भिक नहीं हुता आ तेटां।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 615.08,
+      "end": 618.08,
+      "text": "I could see that set piece के लावा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Mixed English and Hindi script (के लावा) appears as non-English text in English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 618.08,
+      "end": 619.08,
+      "text": "कुछ- औच्च actions के लावा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is corrupted, contains non-English characters and lacks context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 619.08,
+      "end": 620.08,
+      "text": "मुझे तो अवर है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 620.08,
+      "end": 622.08,
+      "text": "मुझे तो आर्सल बिल्कुल इम्प्रेसिव नहीं लेगी"
+    },
+    {
+      "start": 622.08,
+      "end": 624.08,
+      "text": "आवरेज तो आवरेज नहीं लेगी"
+    },
+    {
+      "start": 624.08,
+      "end": 626.08,
+      "text": "अच्छी तरह हमारी प्रेस एक मिट ब्लॉक थी"
+    },
+    {
+      "start": 626.08,
+      "end": 628.08,
+      "text": "लाउंडो मुरीनी ना बिल्कुल एक खुम्पाक्त"
+    },
+    {
+      "start": 628.08,
+      "end": 630.08,
+      "text": "442 ब्लॉक उठा रहा था कि बाई"
+    },
+    {
+      "start": 630.08,
+      "end": 632.08,
+      "text": "You can't ignore the principles of football.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 95,
+        "coherence": 95,
+        "suspicious": false,
+        "reason": "Clear, concise statement with no ambiguities or repetitions. Directly addresses the topic without extra fluff."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 632.08,
+      "end": 635.08,
+      "text": "You can't give space in midfield to a team",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 95,
+        "coherence": 90,
+        "suspicious": false,
+        "reason": "Clear football context with no grammatical errors. Short phrase but contextually complete for sports discussion."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 635.08,
+      "end": 637.08,
+      "text": "Which overloads in midfield.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 0,
+        "coherence": 0,
+        "suspicious": false,
+        "reason": "Incomplete sentence. Missing context for 'which overloads' - likely refers to football tactics but lacks subject and object."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 637.08,
+      "end": 639.08,
+      "text": "Lewis Kelly, his fullback comes in,",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 0,
+        "coherence": 0,
+        "suspicious": false,
+        "reason": "Incomplete sentence fragment without context"
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 639.08,
+      "end": 641.08,
+      "text": "His forwards drop, whatever.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 100,
+        "coherence": 100,
+        "suspicious": false,
+        "reason": "Short, clear phrase with no ambiguity. No errors detected."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 641.08,
+      "end": 643.08,
+      "text": "You can't give so much space there.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 95,
+        "coherence": 95,
+        "suspicious": false,
+        "reason": "Short, clear phrase with no ambiguity. No repetition or corruption."
+      },
+      "review_decision": {
+        "status": "accepted",
+        "needs_review": false,
+        "agreement": true
+      },
+      "needs_review": false
+    },
+    {
+      "start": 643.08,
+      "end": 648.68,
+      "text": "We were so compact, Mbappé, Bellingham, so patient front two-pey, Winger dono andar aardha gular",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text contains multiple misspellings and unclear terms like 'two-pey', 'Winger dono andar aardha gular' which are not standard football terms. No context provided for these terms."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 648.68,
+      "end": 651.92,
+      "text": "And aardha gular, I am really happy kusne poori game complete kare laando mostly",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text contains multiple non-English words and unclear phrases. No context for 'aardha gular', 'kusne poori game', 'complete kare laando'."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 651.92,
+      "end": 654.32,
+      "text": "Because aardha gular iss se pehle bench kar dete hum",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is gibberish with no recognizable English words or context. No meaningful phrases detected."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 654.32,
+      "end": 657.56,
+      "text": "Ki game aardha gular physical ho gaye to aardha gular hi dhila ho usse hota dete",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi/Urdu, not English. Contains no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 657.56,
+      "end": 658.16,
+      "text": "aardha gular",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": true,
+        "reason": "Text is a single word with no context, likely corrupted or misheard."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 658.08,
+      "end": 660.08,
+      "text": "अर्दा गूलर आट 70 बंटेच्ट आओं दे बाल।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Devanagari script with no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 660.08,
+      "end": 661.08,
+      "text": "तो अपनी र्यार्ण के लिए हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 661.08,
+      "end": 664.08,
+      "text": "आप तो इसा लगा लिए कि उसने कुछ मेजर इंपाक्ट ड़ा"
+    },
+    {
+      "start": 664.08,
+      "end": 667.08,
+      "text": "जेतना दियो मांडे और बापे अस्पैस्टी बेलिंग नहीं ड़ा लॉंडो"
+    },
+    {
+      "start": 681.08,
+      "end": 685.08,
+      "text": "मुझे तो एक भी प्लेर आओट आथ से इंचे लगाईं"
+    },
+    {
+      "start": 685.08,
+      "end": 687.08,
+      "text": "कुकु रहा अपने दूर जीत रहा बाल बरते खतर नार्था"
+    },
+    {
+      "start": 687.08,
+      "end": 689.08,
+      "text": "कुनाटे हाउसन वाट गेम हाउसन प्लेर लॉंडो"
+    },
+    {
+      "start": 689.08,
+      "end": 691.08,
+      "text": "कि मर्डु उसको बस पे छोड़ के लिए चली गए बैचू"
+    },
+    {
+      "start": 691.08,
+      "end": 693.08,
+      "text": "बिना उसको कारी करें"
+    },
+    {
+      "start": 693.08,
+      "end": 695.08,
+      "text": "मेंभी वो पतनी रुक रहा हैं लिंडों जोभी करा है नो"
+    },
+    {
+      "start": 695.08,
+      "end": 697.14,
+      "text": "मैं मैं मैं पहासे बोलू बारी।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Repetitive phrase with no clear meaning in English. Text is in Hindi script."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 697.62,
+      "end": 699.12,
+      "text": "यह टीम क्या किया कर सकती है आर।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcripts should be in English per context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 699.28,
+      "end": 700.34,
+      "text": "यह टीम क्या कापुबल क molecular",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": true,
+        "reason": "Text is corrupted: 'यह टीम क्या कापुबल क molecular' contains non-English characters and incomplete words."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 700.48,
+      "end": 701.78,
+      "text": "ऍहकारеерем का लोगगません क्या।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 0,
+        "coherence": 0,
+        "suspicious": false,
+        "reason": "Text is entirely non-English characters, no readable words detected."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 702.0,
+      "end": 703.3,
+      "text": "इतनी बढ़ olika team है इत下次 कर सकती है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Mixed script (Devanagari/English), broken words, no context. 'olika' and 'इतनी' seem corrupted."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 703.98,
+      "end": 705.04,
+      "text": "मरीनो objectively balance everyone",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is a single fragmented phrase with no context or structure. No English text provided."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 705.04,
+      "end": 707.02,
+      "text": "वो belidom ओवाई किञ्ट लिए ट्रीट कर रहा रहा communion",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi/Urdu script with no English words. Contains no meaningful English phrases. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 707.3,
+      "end": 709.04,
+      "text": "खेठ न ईंड подтकी Stephen cevio",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is corrupted with non-English characters and misspelled names. No coherent meaning."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 708.08,
+      "end": 723.08,
+      "text": "जो आज से जेब कत्री करी है, राइस की, जो उसके चावल उबाले है मेरे दोस्तों, जो दो फ्री किक्स पे राइस राइस राइस शुम शुम के थड़ गया था लौड़ों में दो साल से वो ताने, पाई कुता बना है बै अच्छी बाते डिसर्फ करते हैं यार",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi with English words, mixed with unclear phrases and repetition. No clear subject or context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 723.08,
+      "end": 726.08,
+      "text": "I know बड़ा कलब हैं हम पर भाई रिवन्ज हमाँ भी ची लौन्डू जेलून लिए भाई",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely non-English with no coherent meaning. Contains Hindi/Urdu script characters and gibberish."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 726.08,
+      "end": 728.08,
+      "text": "आर्सल, I respect, it's a very good club कोई दिक्कत नहीं हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Mixed English and Hindi script. Inconsistent punctuation. No clear speaker turns. Text appears corrupted."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 729.08,
+      "end": 733.08,
+      "text": "जो बेलिंगम में सिंगल हानडिटली मिट्फिल्ड को अरिया लूइए से लिए राइज को",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 733.08,
+      "end": 735.08,
+      "text": "आप जा यहां जाता हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 70,
+        "suspicious": false,
+        "reasons": [
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 734.08,
+      "end": 736.08,
+      "text": "कि वाओ",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": true,
+        "reason": "Text is corrupted, appears to be non-English characters without context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 736.08,
+      "end": 738.08,
+      "text": "और मुरिनियो आफका देखें नहीं आप लिए चाहिब कहा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases or context. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 738.08,
+      "end": 740.08,
+      "text": "ओं देखें में ददाद आंगार गए",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Devanagari script with no English words. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 740.08,
+      "end": 742.08,
+      "text": "बेलिंगम हैं एसा यॉंग चाइड दोइन ये सब चिजह।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains no meaningful English phrases. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 742.08,
+      "end": 744.08,
+      "text": "ब्लाक खोल है का फूटबाल का ब्लाक खोल",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Contains repeated phrase 'ब्लाक खोल' with no context. No English words present."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 755.08,
+      "end": 757.08,
+      "text": "इसा शेम इसा शेम लॉंडो"
+    },
+    {
+      "start": 757.08,
+      "end": 759.08,
+      "text": "इसा शेम लॉंडो"
+    },
+    {
+      "start": 759.08,
+      "end": 761.08,
+      "text": "कि हम स्टरगल कर रहे है लीग में"
+    },
+    {
+      "start": 761.08,
+      "end": 763.08,
+      "text": "इसा शेम इसा हाउ वह दो चुड़ रहे था"
+    },
+    {
+      "start": 763.08,
+      "end": 765.08,
+      "text": "विए पास्त आप पास्त अप विप रहा"
+    },
+    {
+      "start": 765.08,
+      "end": 767.08,
+      "text": "मुझे तो बहुत मजा आहे"
+    },
+    {
+      "start": 767.08,
+      "end": 769.08,
+      "text": "मुझे थों लक था"
+    },
+    {
+      "start": 769.08,
+      "end": 772.44,
+      "text": "तो तुम अर्लियों पाइश में दो गोल मारते हो, वो बार बार तो नहीं होगा, आइ नू, आइ नू"
+    },
+    {
+      "start": 772.44,
+      "end": 778.84,
+      "text": "पर भाई वो रण कामा विंगा को वो बाल, वो रिसक, जो पहले गोल पे बन्दे आराइफ करना, कामा विंगा वो बॉक्स में"
+    },
+    {
+      "start": 778.84,
+      "end": 779.84,
+      "text": "कामा विंगा को कबी तो रॉडरी के तरह याफर फरिइंखे ट्यूंग की तरह, वो नहीं ही पर प्रोफाईल ही वो नही है, वो इसका प्राइगा शुकता खातर अपन्सी बारी चीज़ा, यह वो बाल के बाल पेशाइ, कामा विंगा और अच्टिय है, अगर वो सिदि भाग"
+    },
+    {
+      "start": 779.84,
+      "end": 781.84,
+      "text": "मृरेनियो उस् स्थिइकामा विंगा लोणडव।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Devanagari script, not English. No English words present. Unreadable for English speaker."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 781.84,
+      "end": 785.3,
+      "text": "कामा विंगा को पभी तुम रोडरी के तरा युस नहीं कर सकता है या फरिंखे द्यूंग के तरा",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": true,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases or context. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "high_confidence_warning",
+        "needs_review": true,
+        "agreement": true
+      },
+      "needs_review": true
+    },
+    {
+      "start": 785.3,
+      "end": 787.46,
+      "text": "ही अधिक नहीं ता घुट उसके प्रोफाईली भुण हैं",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 787.46,
+      "end": 793.22,
+      "text": "He is a player who can arrive, who has that movement to dismark physical running capacity, you use him like that.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 100,
+        "suspicious": false,
+        "reasons": []
+      },
+      "qwen_review": {
+        "readability": 35,
+        "coherence": 25,
+        "suspicious": false,
+        "reason": "Unintelligible phrases: 'demark physical running capacity' likely means 'demark' is a typo for 'demarcate' but context suggests 'dismark' is intended as 'disarm' or 'disrupt'. 'Arrive' is unclear. Overall, the sentence structure is broken and lacks context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 792.84,
+      "end": 798.04,
+      "text": "कामा विंगा द्राइव अच्छी करता है अगर वो सीदी भागा लेगा तो बिल्कुल घोड़े के थारा भागा लेगा आइ नू",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi/Urdu script with no English words. Contains unclear phrases like 'कामा विंगा द्राइव' and 'बिल्कुल घोड़े के थारा'. No English context for evaluation."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 798.04,
+      "end": 800.34,
+      "text": "और वो तेस्टिंट टर्मिंग जादा भो नहीं नहीं रूँडू",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains non-standard characters (ॅ, रूँडू). No clear meaning or context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 800.34,
+      "end": 803.54,
+      "text": "दिफेंसिल इस्ट्रोंग है और फिजिकल कपास्छी खतर नाक है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcripts should be in English per context."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 803.74,
+      "end": 805.54,
+      "text": "ताकल सेड़ वो सब चीज़ बहुत है",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 805.54,
+      "end": 807.54,
+      "text": "देवेइ इस रणिंग डानिमिर्स आर अच्छे",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is entirely in Devanagari script with no English words. Contains no meaningful English text for readability or coherence assessment."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 808.84,
+      "end": 811.84,
+      "text": "कि तू बॉक्स में गुस। तू कर, तू गुस कोई नहीं लिए।"
+    },
+    {
+      "start": 811.84,
+      "end": 814.84,
+      "text": "विकिस आप पारागा गुड, तू आवीज़ड़़ गूड, आप आप तिन्में नहीं।"
+    },
+    {
+      "start": 827.84,
+      "end": 831.04,
+      "text": "तीम चार दो जीत रही है। इसका बिग बिग रज़ाल्ट पर है।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 831.04,
+      "end": 834.8,
+      "text": "बहुत बहुत बहुत रज़ाल्ट है लोंडो। वेल, कहाँ जाएगी ये टीम?",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi with no English context. Contains repeated 'बहुत' and unclear phrase 'रज़ाल्ट' (likely 'result' but misspelled). 'लोंडो' is non-standard English. No clear subject or flow."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 834.8,
+      "end": 838.88,
+      "text": "क्या होगा विनीश्यस जुनियर का फॉच्यर? इस नहीं आप इंपूर्टेंस लोंडो।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi with technical terms; no English context. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 838.88,
+      "end": 842.6,
+      "text": "नहीं। अगर विनीस्यस जुनियर पर जुज़ेंस तो लिएव रियाल मुटिर नेक्स सीजन जाएगी।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is in Hindi script with no English words. Contains non-standard terms like 'विनीस्यस' and 'जुनियर' which don't match common Hindi/English patterns. No clear meaning."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 853.84,
+      "end": 868.84,
+      "text": "आसान नहीं है भाई। आप बहुत महंगी फी तो गेट विनीश्यस और अगर कोई कलब ready to pay है और विनीश्यस वाँज तो गो आज तो लिव और अपने हाप रियाक्षनरी निराल उंड़ो, आप फूटबोल इस प्लेर्स लिएव.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is heavily corrupted with non-English characters, missing spaces, and unclear phrases. No coherent meaning detected."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 868.84,
+      "end": 870.84,
+      "text": "रुनालडो नव्जारी ने बार्�. त।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is corrupted with missing characters and unclear symbols (e.g., 'बार्�.')"
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 870.84,
+      "end": 871.84,
+      "text": "एक साज तॆपक्षान नहीं ले थी।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 871.84,
+      "end": 873.84,
+      "text": "एक प्राइरज़जाकी ले थी एक साल के लिए एसी वार्थ कलास का एक हाँ आप एक साथ पौटाराण.",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": true,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 873.84,
+      "end": 874.84,
+      "text": "तु प्लेर से लिए।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 70,
+        "suspicious": false,
+        "reasons": [
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi script, not English. Not a valid English transcript."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 874.84,
+      "end": 878.26,
+      "text": "जाते लौणडो, ऐसा हमेशा नहीं होता, सपने पूरे नहीं होते हमेशा"
+    },
+    {
+      "start": 878.26,
+      "end": 883.84,
+      "text": "और वीनी के केस में, ही स्लागद आफ फर वान मोमेंट, दियो मान्डे केमन और स्नाज़ इस प्रोजिशिश्ळ"
+    },
+    {
+      "start": 883.84,
+      "end": 885.7,
+      "text": "और अभी रोदरीगो आने वाला है बायदे वे"
+    },
+    {
+      "start": 885.7,
+      "end": 888.5,
+      "text": "मैं जादा कुछ अस्पेट नहीं कर रोदरीगो, इस वो अनफिट होगा पर शौर"
+    },
+    {
+      "start": 888.5,
+      "end": 891.22,
+      "text": "बेट वो आने वाला है, भूजोलक्या आने वाली है"
+    },
+    {
+      "start": 891.22,
+      "end": 893.22,
+      "text": "बंगाल की मिर्ची आने वाली लौणडो"
+    },
+    {
+      "start": 894.22,
+      "end": 897.22,
+      "text": "बाय यार, मैं कौनसा प्लेर भूल गया, मुझे बताओ लौणडो"
+    },
+    {
+      "start": 897.22,
+      "end": 900.22,
+      "text": "मैं कौनसा प्लेर भूल रहा हूं कि मुरीनिद ने चेंज़ेज ये बड़े लेट तक करें एं"
+    },
+    {
+      "start": 900.22,
+      "end": 902.22,
+      "text": "उसने वीनी को इंटेडूस भी नहीं करा आआ"
+    },
+    {
+      "start": 903.22,
+      "end": 907.22,
+      "text": "कि हम 4-2 जीत रहे है, मैं वीनी को आणा चेंज़े रहा हूं"
+    },
+    {
+      "start": 907.22,
+      "end": 909.22,
+      "text": "और मुझे वीनी का अपलोड़ेज़ तो वीनी"
+    },
+    {
+      "start": 911.22,
+      "end": 913.22,
+      "text": "वीनी के सामने जुकर आया है"
+    },
+    {
+      "start": 913.22,
+      "end": 915.22,
+      "text": "तो वीनी के वालिया है"
+    },
+    {
+      "start": 915.22,
+      "end": 917.22,
+      "text": "मुरीनिए इस चीज़ों में"
+    },
+    {
+      "start": 917.22,
+      "end": 919.22,
+      "text": "उसको दिख रहा दिख रहा त्रेनिंग सेशन में"
+    },
+    {
+      "start": 920.22,
+      "end": 922.22,
+      "text": "जाँवाइट बायी"
+    },
+    {
+      "start": 922.22,
+      "end": 924.22,
+      "text": "आगया आएइनो कि अमारी भाक रैन लिंट"
+    },
+    {
+      "start": 924.22,
+      "end": 926.22,
+      "text": "स्तिल एक शामपजी विनिंग बाक रैन है"
+    },
+    {
+      "start": 926.22,
+      "end": 928.22,
+      "text": "यह तो कोई सर्किर रामोस नहीं तीम है"
+    },
+    {
+      "start": 928.22,
+      "end": 930.22,
+      "text": "पेपे नहीं आई यू उसके वालिद कलास बाक रैन लिए"
+    },
+    {
+      "start": 930.22,
+      "end": 939.22,
+      "text": "एक वाल्ड क्लास बैक्रेन बर कुकुर्या इस बिग वेड वाल्बेर्द एक सॉलिड राइड बैब अगर कुनाट्या अपनी गेम को अप कर दे विद हाउस, इस गुड पार्टिन्शिब रूडी कर एक अच्छापशन है"
+    },
+    {
+      "start": 939.22,
+      "end": 941.22,
+      "text": "हमें वो सिलूशन दोड़ने पढ़ेंगे हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is not in English, so it's invalid for English speech review."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 941.22,
+      "end": 944.22,
+      "text": "Just to be solid, नाचो के साथ हम चामपेजी जीचूए हैं, नाचो के साथ हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Mixed script and unclear phrasing. Hindi script mixed with English. No context for 'चामपेजी जीचूए' - likely corrupted or misheard."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 944.22,
+      "end": 946.22,
+      "text": "तो तुम स्वाइरों किस प्रूफाल की बात कर रहा हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 946.22,
+      "end": 949.22,
+      "text": "जो हरामी, no nonsense, basics फूटबौल के च्छी करते हूं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Mixed language, no context, unclear terms"
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 949.22,
+      "end": 954.22,
+      "text": "वो सिलूशन दोड़ने पढ़ेंगे हैं।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 50,
+        "suspicious": true,
+        "reasons": [
+          "Excessive fragmented words",
+          "Unusual symbol-heavy output"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is in Hindi, not English. Transcript is corrupted for English speech."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 952.22,
+      "end": 967.22,
+      "text": "तो अगर वो आजाए तो ये टिंग क्या क्या नहीं कर सूदे भाई यार बॉलाव आम सो हाप्पी तो विवर प्लेंग तोड़ा लग भी ची लूंडू बड़ा आने आली चे साथ गेमें जीतो लो प्रेशर बनाओ प्लीस हारो मात बक्छोदी मत करो अपने घर में आवे फर",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 15,
+        "coherence": 15,
+        "suspicious": false,
+        "reason": "Text is heavily corrupted with non-English characters, random words, and no clear meaning. No coherent sentences detected."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 965.22,
+      "end": 969.22,
+      "text": "अपने घर में अवे फरम हूम और प्लीस कीप उन्सकोरिंग और लॉन्डो।",
+      "source": "recovered",
+      "heuristic_quality": {
+        "quality_score": 80,
+        "suspicious": false,
+        "reasons": [
+          "Excessive fragmented words"
+        ]
+      },
+      "qwen_review": {
+        "readability": 10,
+        "coherence": 10,
+        "suspicious": false,
+        "reason": "Text is entirely in Hindi script with no English words. Contains no meaningful English phrases or sentences. Unintelligible to English speakers."
+      },
+      "review_decision": {
+        "status": "review_required",
+        "needs_review": true,
+        "agreement": false
+      },
+      "needs_review": true
+    },
+    {
+      "start": 969.22,
+      "end": 973.22,
+      "text": "तो वेर दी उठिम्द स्टिंगोस खाला बारीज बाबाई"
+    }
+  ],
+  "statistics": {
+    "original_segment_count": 247,
+    "recovered_segment_count": 110,
+    "segment_count": 357,
+    "covered_seconds": 877.0,
+    "coverage_percent": 90.07,
+    "initial_gap_count": 11,
+    "remaining_gap_count": 5
+  },
+  "initial_gaps": [
+    {
+      "start": 42.73,
+      "end": 72.73,
+      "duration": 30.0
+    },
+    {
+      "start": 126.51,
+      "end": 156.51,
+      "duration": 30.0
+    },
+    {
+      "start": 351.08,
+      "end": 382.08,
+      "duration": 31.0
+    },
+    {
+      "start": 525.08,
+      "end": 556.08,
+      "duration": 31.0
+    },
+    {
+      "start": 601.08,
+      "end": 620.08,
+      "duration": 19.0
+    },
+    {
+      "start": 630.08,
+      "end": 661.08,
+      "duration": 31.0
+    },
+    {
+      "start": 667.08,
+      "end": 681.08,
+      "duration": 14.0
+    },
+    {
+      "start": 695.08,
+      "end": 755.08,
+      "duration": 60.0
+    },
+    {
+      "start": 779.84,
+      "end": 808.84,
+      "duration": 29.0
+    },
+    {
+      "start": 814.84,
+      "end": 874.84,
+      "duration": 60.0
+    },
+    {
+      "start": 939.22,
+      "end": 969.22,
+      "duration": 30.0
+    }
+  ],
+  "gaps": [
+    {
+      "start": 351.08,
+      "end": 364.08,
+      "duration": 13.0
+    },
+    {
+      "start": 667.08,
+      "end": 681.08,
+      "duration": 14.0
+    },
+    {
+      "start": 744.08,
+      "end": 755.08,
+      "duration": 11.0
+    },
+    {
+      "start": 814.84,
+      "end": 827.84,
+      "duration": 13.0
+    },
+    {
+      "start": 842.6,
+      "end": 853.84,
+      "duration": 11.24
+    }
+  ],
+  "recovery": {
+    "enabled": true,
+    "attempts": [
+      {
+        "gap": {
+          "start": 42.73,
+          "end": 72.73,
+          "duration": 30.0
+        },
+        "windows": [
+          {
+            "start": 42.73,
+            "end": 57.73,
+            "accepted_segments": 5
+          },
+          {
+            "start": 55.73,
+            "end": 70.73,
+            "accepted_segments": 8
+          },
+          {
+            "start": 68.73,
+            "end": 72.73,
+            "accepted_segments": 1
+          }
+        ],
+        "recovered_segments": 13
+      },
+      {
+        "gap": {
+          "start": 126.51,
+          "end": 156.51,
+          "duration": 30.0
+        },
+        "windows": [
+          {
+            "start": 126.51,
+            "end": 141.51,
+            "accepted_segments": 7
+          },
+          {
+            "start": 139.51,
+            "end": 154.51,
+            "accepted_segments": 5
+          },
+          {
+            "start": 152.51,
+            "end": 156.51,
+            "accepted_segments": 1
+          }
+        ],
+        "recovered_segments": 11
+      },
+      {
+        "gap": {
+          "start": 351.08,
+          "end": 382.08,
+          "duration": 31.0
+        },
+        "windows": [
+          {
+            "start": 351.08,
+            "end": 366.08,
+            "accepted_segments": 0
+          },
+          {
+            "start": 364.08,
+            "end": 379.08,
+            "accepted_segments": 4
+          },
+          {
+            "start": 377.08,
+            "end": 382.08,
+            "accepted_segments": 3
+          }
+        ],
+        "recovered_segments": 7
+      },
+      {
+        "gap": {
+          "start": 525.08,
+          "end": 556.08,
+          "duration": 31.0
+        },
+        "windows": [
+          {
+            "start": 525.08,
+            "end": 540.08,
+            "accepted_segments": 7
+          },
+          {
+            "start": 538.08,
+            "end": 553.08,
+            "accepted_segments": 10
+          },
+          {
+            "start": 551.08,
+            "end": 556.08,
+            "accepted_segments": 2
+          }
+        ],
+        "recovered_segments": 17
+      },
+      {
+        "gap": {
+          "start": 601.08,
+          "end": 620.08,
+          "duration": 19.0
+        },
+        "windows": [
+          {
+            "start": 601.08,
+            "end": 616.08,
+            "accepted_segments": 2
+          },
+          {
+            "start": 614.08,
+            "end": 620.08,
+            "accepted_segments": 4
+          }
+        ],
+        "recovered_segments": 6
+      },
+      {
+        "gap": {
+          "start": 630.08,
+          "end": 661.08,
+          "duration": 31.0
+        },
+        "windows": [
+          {
+            "start": 630.08,
+            "end": 645.08,
+            "accepted_segments": 7
+          },
+          {
+            "start": 643.08,
+            "end": 658.08,
+            "accepted_segments": 5
+          },
+          {
+            "start": 656.08,
+            "end": 661.08,
+            "accepted_segments": 3
+          }
+        ],
+        "recovered_segments": 13
+      },
+      {
+        "gap": {
+          "start": 667.08,
+          "end": 681.08,
+          "duration": 14.0
+        },
+        "windows": [
+          {
+            "start": 667.08,
+            "end": 681.08,
+            "accepted_segments": 0
+          }
+        ],
+        "recovered_segments": 0
+      },
+      {
+        "gap": {
+          "start": 695.08,
+          "end": 755.08,
+          "duration": 60.0
+        },
+        "windows": [
+          {
+            "start": 695.08,
+            "end": 710.08,
+            "accepted_segments": 10
+          },
+          {
+            "start": 708.08,
+            "end": 723.08,
+            "accepted_segments": 1
+          },
+          {
+            "start": 721.08,
+            "end": 736.08,
+            "accepted_segments": 5
+          },
+          {
+            "start": 734.08,
+            "end": 749.08,
+            "accepted_segments": 5
+          },
+          {
+            "start": 747.08,
+            "end": 755.08,
+            "accepted_segments": 0
+          }
+        ],
+        "recovered_segments": 18
+      },
+      {
+        "gap": {
+          "start": 779.84,
+          "end": 808.84,
+          "duration": 29.0
+        },
+        "windows": [
+          {
+            "start": 779.84,
+            "end": 794.84,
+            "accepted_segments": 5
+          },
+          {
+            "start": 792.84,
+            "end": 807.84,
+            "accepted_segments": 5
+          },
+          {
+            "start": 805.84,
+            "end": 808.84,
+            "accepted_segments": 0
+          }
+        ],
+        "recovered_segments": 9
+      },
+      {
+        "gap": {
+          "start": 814.84,
+          "end": 874.84,
+          "duration": 60.0
+        },
+        "windows": [
+          {
+            "start": 814.84,
+            "end": 829.84,
+            "accepted_segments": 0
+          },
+          {
+            "start": 827.84,
+            "end": 842.84,
+            "accepted_segments": 4
+          },
+          {
+            "start": 840.84,
+            "end": 855.84,
+            "accepted_segments": 0
+          },
+          {
+            "start": 853.84,
+            "end": 868.84,
+            "accepted_segments": 1
+          },
+          {
+            "start": 866.84,
+            "end": 874.84,
+            "accepted_segments": 5
+          }
+        ],
+        "recovered_segments": 9
+      },
+      {
+        "gap": {
+          "start": 939.22,
+          "end": 969.22,
+          "duration": 30.0
+        },
+        "windows": [
+          {
+            "start": 939.22,
+            "end": 954.22,
+            "accepted_segments": 5
+          },
+          {
+            "start": 952.22,
+            "end": 967.22,
+            "accepted_segments": 1
+          },
+          {
+            "start": 965.22,
+            "end": 969.22,
+            "accepted_segments": 1
+          }
+        ],
+        "recovered_segments": 7
+      }
+    ]
+  }
+}
