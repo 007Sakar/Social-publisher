@@ -37,3 +37,11 @@ h1,h2,h3,.brand h2{font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter
 .your-data button{margin-top:14px}
 .app-shell .connected-account .connected-dot{width:9px;height:9px;margin-left:auto;border-radius:50%;background:#2fbf71}
 .app-shell .account-info span{overflow-wrap:anywhere}
+.composer-check{margin-top:12px;color:var(--text-secondary);font-size:.9rem}
+.platform-check{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:10px 12px;margin-top:8px;border:1px solid var(--border-color);border-radius:12px}
+.platform-check p{width:100%;overflow-wrap:anywhere}
+.composer-check .over{color:var(--air)}
+.busy-bar{height:6px;margin-bottom:6px;border-radius:9px;background:linear-gradient(90deg,var(--accent) 40%,var(--soft) 40%);background-size:200% 100%;animation:busy 1.1s linear infinite}
+@keyframes busy{to{background-position:-200% 0}}
+.app-shell .calendar-post-dot[draggable="true"]{cursor:grab}
+@media(prefers-reduced-motion:reduce){.busy-bar{animation:none}}

@@ -8,6 +8,7 @@ import {
 
 import "./App.css";
 import CalendarPage from "./CalendarPage";
+import ComposerCheck from "./ComposerCheck";
 import PublishedPage from "./PublishedPage";
 import DraftsPage from "./DraftsPage";
 import AnalyticsPage from "./AnalyticsPage";
@@ -1828,6 +1829,14 @@ if (!authToken) {
                 <span>{caption.length}/2200</span>
 
               </div>
+
+              <ComposerCheck
+                file={file}
+                previewUrl={previewUrl}
+                caption={caption}
+                platforms={selectedPlatforms}
+                busy={youtubeUploading || instagramPublishing}
+              />
 
 {/* YOUTUBE VIDEO DETAILS */}
 {selectedPlatforms.includes("youtube") && (

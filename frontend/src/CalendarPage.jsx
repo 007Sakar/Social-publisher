@@ -382,9 +382,39 @@ const response = await apiFetch(endpoint, {
               const isToday = key === dateKey(new Date());
               const isSelected = key === selectedDate;
 
+              const movePost = async (event) => {
+                event.preventDefault();
+                const id = event.dataTransfer.getData("text/post-id");
+                const post = posts.find((p) => String(p.id) === id);
+                if (!post) return;
+                const old = new Date(post.scheduled_at);
+                const next = new Date(day);
+                next.setHours(old.getHours(), old.getMinutes(), 0, 0);
+                if (next.getTime() === old.getTime()) return;
+                if (next < new Date()) {
+                  setNotice("Choose a future date and time.");
+                  return;
+                }
+                try {
+                  const res = await apiFetch(`scheduled/${post.id}/`, {
+                    method: "PATCH",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ scheduled_at: next.toISOString() }),
+                  });
+                  if (!res.ok) throw new Error();
+                  setNotice("Post rescheduled.");
+                  setSelectedDate(key);
+                  loadPosts();
+                } catch {
+                  setNotice("Could not reschedule that post.");
+                }
+              };
+
               return (
                 <button
                   key={`${key}-${index}`}
+                  onDragOver={(event) => event.preventDefault()}
+                  onDrop={movePost}
                   className={`calendar-day ${
                     !isCurrentMonth ? "outside-month" : ""
                   } ${isToday ? "today" : ""} ${
@@ -399,8 +429,10 @@ const response = await apiFetch(endpoint, {
                   <div className="calendar-day-posts">
                     {dayPosts.slice(0, 2).map((post) => (
                       <span
-                        key={post.id}
-                        className={`calendar-post-dot ${post.status}`}
+                          draggable={["scheduled", "draft"].includes(post.status) && !!post.scheduled_at}
+                          onDragStart={(event) => event.dataTransfer.setData("text/post-id", String(post.id))}
+                          key={post.id}
+                          className={`calendar-post-dot ${post.status}`}
                         title={post.caption || "Untitled post"}
                       >
                         {post.caption || "Untitled post"}
