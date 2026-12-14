@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap');
+:root,[data-theme="dark"]{--app-bg:#0d1320;--sidebar-bg:#111929;--card-bg:#151e30;--panel-bg:#19233a;--input-bg:#101829;--border-color:#27324a;--text-primary:#eef2fb;--text-secondary:#a3aec6;--text-muted:#7f8ba6;--hover-bg:#1d2942;--accent:#3d6bff;--air:#e8483f;--soft:#1c2a52;--soft-text:#b9caff}
+[data-theme="light"]{--app-bg:#eef2f8;--sidebar-bg:#fff;--card-bg:#fff;--panel-bg:#fff;--input-bg:#f4f6fb;--border-color:#d9e0ee;--text-primary:#131b2e;--text-secondary:#4f5b76;--text-muted:#6d7891;--hover-bg:#e8eefc;--soft:#e3eaff;--soft-text:#2246b8}
+h1,h2,h3,.brand h2{font-family:'Bricolage Grotesque','DM Sans',sans-serif;letter-spacing:-.01em}
+.app-shell .welcome-row h1{font-size:clamp(1.7rem,3.5vw,2.5rem)}
+.app-shell .composer-card,.app-shell .side-card,.app-shell .stat-card{border-radius:18px;border-color:var(--border-color)}
+.app-shell .nav-item{border-radius:10px;transition:background .15s}
+.app-shell .nav-item.active{background:var(--soft);color:var(--soft-text);box-shadow:inset 3px 0 var(--accent)}
+.app-shell .primary-button{background:var(--accent);color:#fff}
+.app-shell .publish-button{background:var(--air);color:#fff;border-radius:999px;padding-inline:26px}
+.app-shell button:active:not(:disabled){transform:scale(.97)}
+.app-shell button:disabled{opacity:.55;cursor:not-allowed}
+.app-shell :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.app-shell .upload-area{border-radius:16px;min-height:220px;transition:border-color .2s,background .2s}
+.app-shell .upload-area:hover,.app-shell .upload-area.dragging{border-color:var(--accent);background:var(--soft)}
+.app-shell .upload-area.dragging{outline:4px solid var(--accent);outline-offset:4px}
+.app-shell .platform-option,.app-shell .publishing-option{border-radius:12px;transition:border-color .15s,background .15s}
+.app-shell .platform-option.selected,.app-shell .publishing-option.selected{border-color:var(--accent);background:var(--soft);color:var(--text-primary)}
+.app-shell .caption-input:focus{border-color:var(--accent)}
+.app-shell .upload-icon,.app-shell .brand-icon{background:var(--accent);color:#fff}
+.jump-button{position:fixed;right:18px;bottom:18px;z-index:40;padding:10px 16px;border-radius:999px;border:1px solid var(--border-color,#27324a);background:#3d6bff;color:#fff}
+.jump-menu{margin:14vh auto auto;width:min(420px,92vw);padding:10px;border:1px solid #27324a;border-radius:16px;background:#151e30;color:#eef2fb}
+.jump-menu::backdrop{background:#0009}
+.jump-menu input,.jump-menu button{display:block;width:100%;padding:11px 12px;border:0;border-radius:10px;background:transparent;color:inherit;text-align:left}
+.jump-menu input{background:#101829;margin-bottom:6px}
+.jump-menu button:hover,.jump-menu button:focus-visible{background:#1c2a52}
+@media(max-width:600px){
+.app-shell .sidebar{position:fixed;inset:auto 0 0 0;width:100%;height:auto;z-index:30;padding:6px;border-right:0;border-top:1px solid var(--border-color)}
+.app-shell .sidebar>:not(.navigation){display:none}
+.app-shell .navigation{display:flex;flex-direction:row;overflow-x:auto}
+.app-shell .nav-item{flex:1;justify-content:center;min-width:48px}
+.app-shell .main-content{padding-bottom:76px}
+.jump-button{bottom:82px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
